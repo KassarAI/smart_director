@@ -1,0 +1,739 @@
+/* ==========================================================================
+   style-rtl.css
+   Right-to-left overrides for all.css.
+
+   Loaded AFTER all.css and only when the current language is Arabic
+   (see templates/layout/default.php), so nothing here needs a [dir=rtl]
+   prefix. Selectors mirror the ones in all.css on purpose: same specificity,
+   later file wins.
+
+   Rule of thumb when adding to this file: move the value to the other side
+   AND clear the side all.css used, e.g.
+       all.css        .x { margin-left: 10px }
+       style-rtl.css  .x { margin-left: 0; margin-right: 10px }
+   Use longhand properties (padding-left, not padding) so unrelated values
+   from all.css are left alone.
+
+   Sections
+     1. Base and typography
+     2. Bootstrap: content and forms
+     3. Bootstrap: components
+     4. Icons and Owl Carousel
+     5. Site components (hero, listings, footer, auth modal, dashboard, cards)
+     6. Bootstrap: directional utilities (ms-*, pe-*, text-end, start-0, ...)
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. Base and typography
+   ========================================================================== */
+:root {
+  /* Arabic-capable system fonts; the Latin brand fonts stay first in each stack */
+  --font-ar: 'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Naskh Arabic', 'Geeza Pro', 'Droid Arabic Naskh', Arial, sans-serif;
+}
+body { font-family: 'Poppins', var(--font-ar); }
+h1, h2, h3, h4, h5, .font-heading,
+.logo, .step-num, .site-footer h6 { font-family: 'Jost', var(--font-ar); }
+.auth-tab, .auth-title, .auth-field label, .auth-submit,
+.auth-input, .auth-form input[type="text"], .auth-form input[type="email"], .auth-form input[type="password"] {
+  font-family: 'Space Grotesk', var(--font-ar);
+}
+
+/* Arabic letters join together: letter-spacing pulls the words apart */
+h1, h2, h3, h4, h5, .font-heading,
+.btn, .eyebrow, .logo, .nav-link-main, .hero-heading h1, .hero-tabs .nav-link,
+.search-btn-block, .quick-search p, .listing-status, .listing-cat, .city-count,
+.stat-item p, .filter-tabs .nav-link, .store-badge small, .testi-source,
+.site-footer h6, .auth-field label, .dash-table th, .badge-eyebrow,
+.search-label-micro, .tmplt-card-zoom, .tmplt-card-cat, .card-builder-label {
+  letter-spacing: 0;
+}
+
+/* Arabic has no italic; browsers fake it by slanting the glyphs */
+.testi-quote { font-style: normal; }
+
+/* Phone numbers keep their left-to-right order inside Arabic text */
+a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+
+/* ==========================================================================
+   2. Bootstrap: content and forms
+   ========================================================================== */
+ol, ul { padding-left: 0; padding-right: 2rem; }
+.list-unstyled, .list-inline, .nav, .navbar-nav, .pagination, .list-group { padding-right: 0; }
+.list-inline-item:not(:last-child) { margin-right: 0; margin-left: .5rem; }
+dd { margin-right: 0; }
+caption { text-align: right; }
+legend { float: right; }
+legend + * { clear: right; }
+
+/* addresses and numbers are typed left-to-right, but the field stays aligned with the others */
+[type=email], [type=number], [type=tel], [type=url] { direction: ltr; text-align: right; }
+
+/* selects */
+.form-select { padding-right: .75rem; padding-left: 2.25rem; background-position: left .75rem center; }
+.form-select[multiple], .form-select[size]:not([size="1"]) { padding-left: .75rem; }
+.form-select-sm { padding-right: .5rem; }
+.form-select-lg { padding-right: 1rem; }
+
+/* checkboxes, radios, switches */
+.form-check { padding-left: 0; padding-right: 1.5em; }
+.form-check .form-check-input { float: right; margin-left: 0; margin-right: -1.5em; }
+.form-check-reverse { padding-left: 1.5em; padding-right: 0; text-align: left; }
+.form-check-reverse .form-check-input { float: left; margin-left: -1.5em; margin-right: 0; }
+.form-switch { padding-left: 0; padding-right: 2.5em; }
+.form-switch .form-check-input { margin-left: 0; margin-right: -2.5em; background-position: right center; }
+.form-switch .form-check-input:checked { background-position: left center; }
+.form-switch.form-check-reverse { padding-left: 2.5em; padding-right: 0; }
+.form-switch.form-check-reverse .form-check-input { margin-left: -2.5em; margin-right: 0; }
+.form-check-inline { margin-right: 0; margin-left: 1rem; }
+.form-check-inline .form-check-input ~ .valid-feedback,
+.form-check-inline .form-check-input ~ .invalid-feedback { margin-left: 0; margin-right: .5em; }
+
+/* floating labels */
+.form-floating > label { left: auto; right: 0; transform-origin: 100% 0; }
+.form-floating > .form-control-plaintext ~ label,
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select ~ label,
+.form-floating > .form-control:-webkit-autofill ~ label {
+  transform: scale(.85) translateY(-.5rem) translateX(-.15rem);
+}
+
+/* validation icons move to the left edge */
+.form-control.is-valid, .was-validated .form-control:valid,
+.form-control.is-invalid, .was-validated .form-control:invalid {
+  padding-right: .75rem;
+  padding-left: calc(1.5em + .75rem);
+  background-position: left calc(.375em + .1875rem) center;
+}
+textarea.form-control.is-valid, .was-validated textarea.form-control:valid,
+textarea.form-control.is-invalid, .was-validated textarea.form-control:invalid {
+  padding-right: .75rem;
+  padding-left: calc(1.5em + .75rem);
+  background-position: top calc(.375em + .1875rem) left calc(.375em + .1875rem);
+}
+.form-select.is-valid:not([multiple]):not([size]), .form-select.is-valid:not([multiple])[size="1"],
+.was-validated .form-select:valid:not([multiple]):not([size]), .was-validated .form-select:valid:not([multiple])[size="1"],
+.form-select.is-invalid:not([multiple]):not([size]), .form-select.is-invalid:not([multiple])[size="1"],
+.was-validated .form-select:invalid:not([multiple]):not([size]), .was-validated .form-select:invalid:not([multiple])[size="1"] {
+  padding-right: .75rem;
+  padding-left: 4.125rem;
+  background-position: left .75rem center, center left 2.25rem;
+}
+
+/* input groups: the joined (square) corners swap sides.
+   all.css squares the right corners of every item but the last and the left
+   corners of every item but the first; here that is reversed, and the two
+   outer corners all.css squared off get their radius back. */
+.input-group > :not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  margin-left: 0;
+  margin-right: calc(var(--bs-border-width) * -1);
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.input-group:not(.has-validation) > :not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating),
+.input-group:not(.has-validation) > .dropdown-toggle:nth-last-child(n+3) {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.input-group:not(.has-validation) > :first-child:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+  border-top-right-radius: var(--bs-border-radius);
+  border-bottom-right-radius: var(--bs-border-radius);
+}
+.input-group > :last-child:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  border-top-left-radius: var(--bs-border-radius);
+  border-bottom-left-radius: var(--bs-border-radius);
+}
+.input-group-lg:not(.has-validation) > :first-child:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+  border-top-right-radius: var(--bs-border-radius-lg);
+  border-bottom-right-radius: var(--bs-border-radius-lg);
+}
+.input-group-lg > :last-child:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  border-top-left-radius: var(--bs-border-radius-lg);
+  border-bottom-left-radius: var(--bs-border-radius-lg);
+}
+.input-group-sm:not(.has-validation) > :first-child:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+  border-top-right-radius: var(--bs-border-radius-sm);
+  border-bottom-right-radius: var(--bs-border-radius-sm);
+}
+.input-group-sm > :last-child:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  border-top-left-radius: var(--bs-border-radius-sm);
+  border-bottom-left-radius: var(--bs-border-radius-sm);
+}
+/* buttons use the site radius (.btn in all.css), not Bootstrap's */
+.input-group:not(.has-validation) > .btn:first-child:not(:last-child):not(.dropdown-toggle):not(.dropdown-menu):not(.form-floating) {
+  border-top-right-radius: var(--radius);
+  border-bottom-right-radius: var(--radius);
+}
+.input-group > .btn:last-child:not(:first-child):not(.dropdown-menu):not(.valid-tooltip):not(.valid-feedback):not(.invalid-tooltip):not(.invalid-feedback) {
+  border-top-left-radius: var(--radius);
+  border-bottom-left-radius: var(--radius);
+}
+.input-group-lg > .form-select { padding-right: 1rem; padding-left: 3rem; }
+.input-group-sm > .form-select { padding-right: .5rem; padding-left: 3rem; }
+
+
+/* ==========================================================================
+   3. Bootstrap: components
+   ========================================================================== */
+
+/* dropdowns (menus placed by Popper follow <html dir="rtl"> on their own) */
+.dropdown-menu { text-align: right; }
+.dropdown-toggle::after,
+.dropup .dropdown-toggle::after,
+.dropstart .dropdown-toggle::after { margin-left: 0; margin-right: .255em; }
+.dropdown-toggle:empty::after,
+.dropup .dropdown-toggle:empty::after,
+.dropend .dropdown-toggle:empty::after,
+.dropstart .dropdown-toggle:empty::after { margin-right: 0; }
+.dropdown-menu[data-bs-popper] { left: auto; right: 0; }
+.dropdown-menu-start[data-bs-popper] { left: auto; right: 0; }
+.dropdown-menu-end[data-bs-popper] { left: 0; right: auto; }
+@media (min-width: 576px) {
+  .dropdown-menu-sm-start[data-bs-popper] { left: auto; right: 0; }
+  .dropdown-menu-sm-end[data-bs-popper] { left: 0; right: auto; }
+}
+@media (min-width: 768px) {
+  .dropdown-menu-md-start[data-bs-popper] { left: auto; right: 0; }
+  .dropdown-menu-md-end[data-bs-popper] { left: 0; right: auto; }
+}
+@media (min-width: 992px) {
+  .dropdown-menu-lg-start[data-bs-popper] { left: auto; right: 0; }
+  .dropdown-menu-lg-end[data-bs-popper] { left: 0; right: auto; }
+}
+@media (min-width: 1200px) {
+  .dropdown-menu-xl-start[data-bs-popper] { left: auto; right: 0; }
+  .dropdown-menu-xl-end[data-bs-popper] { left: 0; right: auto; }
+}
+@media (min-width: 1400px) {
+  .dropdown-menu-xxl-start[data-bs-popper] { left: auto; right: 0; }
+  .dropdown-menu-xxl-end[data-bs-popper] { left: 0; right: auto; }
+}
+.dropend .dropdown-menu[data-bs-popper] { left: auto; right: 100%; margin-left: 0; margin-right: var(--bs-dropdown-spacer); }
+.dropend .dropdown-toggle::after { margin-left: 0; margin-right: .255em; border-left: 0; border-right: .3em solid; }
+.dropstart .dropdown-menu[data-bs-popper] { left: 100%; right: auto; margin-right: 0; margin-left: var(--bs-dropdown-spacer); }
+.dropstart .dropdown-toggle::before { margin-right: 0; margin-left: .255em; border-right: 0; border-left: .3em solid; }
+.dropdown-toggle-split::after,
+.dropup .dropdown-toggle-split::after,
+.dropend .dropdown-toggle-split::after { margin-right: 0; }
+.dropstart .dropdown-toggle-split::before { margin-left: 0; }
+
+/* button groups: same corner swap as input groups */
+.btn-group > .btn-group:not(:first-child),
+.btn-group > :not(.btn-check:first-child) + .btn { margin-left: 0; margin-right: calc(var(--bs-border-width) * -1); }
+.btn-group > .btn:not(:last-child):not(.dropdown-toggle),
+.btn-group > .btn.dropdown-toggle-split:first-child,
+.btn-group > .btn-group:not(:last-child) > .btn { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.btn-group > .btn:nth-child(n+3),
+.btn-group > :not(.btn-check) + .btn,
+.btn-group > .btn-group:not(:first-child) > .btn { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.btn-group > .btn:first-child:not(:last-child):not(.dropdown-toggle) { border-top-right-radius: var(--radius); border-bottom-right-radius: var(--radius); }
+.btn-group > .btn:last-child:not(:first-child) { border-top-left-radius: var(--radius); border-bottom-left-radius: var(--radius); }
+
+/* navbar, cards, accordion, breadcrumb */
+.navbar-brand { margin-right: 0; margin-left: var(--bs-navbar-brand-margin-end); }
+.card-link + .card-link { margin-left: 0; margin-right: var(--bs-card-spacer-x); }
+.accordion-button { text-align: right; }
+.accordion-button::after { margin-left: 0; margin-right: auto; }
+.breadcrumb-item + .breadcrumb-item { padding-left: 0; padding-right: var(--bs-breadcrumb-item-padding-x); }
+.breadcrumb-item + .breadcrumb-item::before { float: right; padding-right: 0; padding-left: var(--bs-breadcrumb-item-padding-x); }
+
+/* pagination: the rounded ends swap (clear first, then set, so a single page keeps all four corners) */
+.page-item:not(:first-child) .page-link { margin-left: 0; margin-right: calc(var(--bs-border-width) * -1); }
+.page-item:first-child .page-link { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.page-item:last-child .page-link { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.page-item:first-child .page-link { border-top-right-radius: var(--bs-pagination-border-radius); border-bottom-right-radius: var(--bs-pagination-border-radius); }
+.page-item:last-child .page-link { border-top-left-radius: var(--bs-pagination-border-radius); border-bottom-left-radius: var(--bs-pagination-border-radius); }
+
+/* alerts, toasts, tooltips */
+.alert-dismissible { padding-right: var(--bs-alert-padding-x); padding-left: 3rem; }
+.alert-dismissible .btn-close { right: auto; left: 0; }
+.toast-header .btn-close { margin-left: calc(-.5 * var(--bs-toast-padding-x)); margin-right: var(--bs-toast-padding-x); }
+.tooltip, .popover { text-align: right; }
+
+/* modal and offcanvas close buttons sit on the left */
+.modal-header .btn-close {
+  margin: calc(-.5 * var(--bs-modal-header-padding-y)) auto calc(-.5 * var(--bs-modal-header-padding-y)) calc(-.5 * var(--bs-modal-header-padding-x));
+}
+.offcanvas-header .btn-close {
+  margin: calc(-.5 * var(--bs-offcanvas-padding-y)) auto calc(-.5 * var(--bs-offcanvas-padding-y)) calc(-.5 * var(--bs-offcanvas-padding-x));
+}
+
+/* offcanvas: "start" slides in from the right, "end" from the left.
+   The open-state rule is repeated after each pair because the placement rule
+   would otherwise outrank all.css's `.offcanvas.showing { transform: none }`. */
+.offcanvas.offcanvas-start {
+  left: auto; right: 0;
+  border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color);
+  transform: translateX(100%);
+}
+.offcanvas.offcanvas-end {
+  right: auto; left: 0;
+  border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color);
+  transform: translateX(-100%);
+}
+.offcanvas.show:not(.hiding), .offcanvas.showing { transform: none; }
+@media (max-width: 575.98px) {
+  .offcanvas-sm.offcanvas-start { left: auto; right: 0; border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(100%); }
+  .offcanvas-sm.offcanvas-end { right: auto; left: 0; border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(-100%); }
+  .offcanvas-sm.show:not(.hiding), .offcanvas-sm.showing { transform: none; }
+}
+@media (max-width: 767.98px) {
+  .offcanvas-md.offcanvas-start { left: auto; right: 0; border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(100%); }
+  .offcanvas-md.offcanvas-end { right: auto; left: 0; border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(-100%); }
+  .offcanvas-md.show:not(.hiding), .offcanvas-md.showing { transform: none; }
+}
+@media (max-width: 991.98px) {
+  .offcanvas-lg.offcanvas-start { left: auto; right: 0; border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(100%); }
+  .offcanvas-lg.offcanvas-end { right: auto; left: 0; border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(-100%); }
+  .offcanvas-lg.show:not(.hiding), .offcanvas-lg.showing { transform: none; }
+}
+@media (max-width: 1199.98px) {
+  .offcanvas-xl.offcanvas-start { left: auto; right: 0; border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(100%); }
+  .offcanvas-xl.offcanvas-end { right: auto; left: 0; border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(-100%); }
+  .offcanvas-xl.show:not(.hiding), .offcanvas-xl.showing { transform: none; }
+}
+@media (max-width: 1399.98px) {
+  .offcanvas-xxl.offcanvas-start { left: auto; right: 0; border-right: 0; border-left: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(100%); }
+  .offcanvas-xxl.offcanvas-end { right: auto; left: 0; border-left: 0; border-right: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color); transform: translateX(-100%); }
+  .offcanvas-xxl.show:not(.hiding), .offcanvas-xxl.showing { transform: none; }
+}
+
+
+/* ==========================================================================
+   4. Icons and Owl Carousel
+   ========================================================================== */
+
+/* arrows that mean "forward / back / out" point the other way */
+.fa-arrow-right, .fa-arrow-left, .fa-arrow-right-long, .fa-arrow-left-long,
+.fa-chevron-right, .fa-chevron-left, .fa-angle-right, .fa-angle-left,
+.fa-angles-right, .fa-angles-left, .fa-caret-right, .fa-caret-left,
+.fa-right-from-bracket, .fa-right-to-bracket, .fa-arrow-up-right-from-square,
+.bi-arrow-right, .bi-arrow-left, .bi-arrow-right-short, .bi-arrow-left-short,
+.bi-chevron-right, .bi-chevron-left, .bi-box-arrow-right, .bi-box-arrow-up-right {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+.newsletter-form .fa-paper-plane { transform: scaleX(-1); }
+
+/* Owl Carousel is initialised without its rtl option, so the track keeps its
+   left-to-right mechanics (otherwise the slides are positioned off-screen);
+   only the content of each slide is right-to-left. */
+.owl-carousel { direction: ltr; }
+.owl-carousel .owl-item { direction: rtl; }
+.owl-nav .fa-arrow-right, .owl-nav .fa-arrow-left { transform: none; }
+
+
+/* ==========================================================================
+   5. Site components
+   ========================================================================== */
+
+/* hero: tabs sit on the right, so the panel's square corner moves there */
+.hero-tabs .nav-link { border-top-left-radius: var(--radius); border-top-right-radius: 0; }
+.hero-search-panel { border-radius: var(--radius) 0 var(--radius) var(--radius); }
+.tab-content { border-top-left-radius: 20px; border-top-right-radius: 0; }
+
+/* listing and detail cards */
+.listing-save { right: auto; left: 16px; }
+.listing-status { left: auto; right: 16px; }
+.detail-author { left: auto; right: 20px; padding-right: 6px; padding-left: 16px; }
+
+/* app badges and footer */
+.store-badge { margin-right: 0; margin-left: 10px; }
+.footer-social a { margin-right: 0; margin-left: 8px; }
+.newsletter-form input { border-radius: 0 var(--radius) var(--radius) 0; }
+.newsletter-form button { border-radius: var(--radius) 0 0 var(--radius); }
+
+/* auth modal: close button on the left */
+.auth-close { margin-left: 0; margin-right: auto; }
+
+/* dashboard */
+.user-hero-card::after { right: auto; left: -50px; }
+
+/* toast shown by _opAlert(): it is centred with left:50%, only the close "x" moves */
+#flash span { margin-left: 0; margin-right: 10px; }
+
+/* business card gallery and builder */
+.tmplt-search { padding-right: 44px; padding-left: 6px; }
+.tmplt-search > i { left: auto; right: 18px; }
+.tmplt-card-current { left: auto; right: 12px; }
+.card-builder-pick { text-align: right; }
+
+/* A business card is a finished design: it must look the same whatever
+   language the page around it is in (and when saved as an image). */
+.vcard-mount { direction: ltr; }
+/* ...but the page's own buttons and watermark inside it follow the page language */
+.public-card-actions, .public-card-mark { direction: rtl; }
+
+
+/* ==========================================================================
+   6. Bootstrap: directional utilities
+   Mirrors Bootstrap 5.3.3's own RTL build (css/bootstrap.rtl.min.css) for
+   every utility whose side depends on direction.
+   Two passes: every "clear" rule comes before every "apply" rule, so that
+   e.g. `me-2 ms-md-3` cannot have one class wipe the margin the other sets.
+   ========================================================================== */
+
+/* -- 1) clear the LTR side ------------------------------------------------ */
+.offset-1,.offset-2,.offset-3,.offset-4,.offset-5,.offset-6,.offset-7,.offset-8,.offset-9,.offset-10,
+.offset-11{margin-left:0}
+.start-0,.start-50,.start-100{left:auto!important}
+.end-0,.end-50,.end-100{right:auto!important}
+.border-end{border-right:0!important}
+.border-start{border-left:0!important}
+.me-1,.me-2,.me-3,.me-4,.me-5,.me-auto{margin-right:0!important}
+.ms-1,.ms-2,.ms-3,.ms-4,.ms-5,.ms-auto{margin-left:0!important}
+.pe-1,.pe-2,.pe-3,.pe-4,.pe-5{padding-right:0!important}
+.ps-1,.ps-2,.ps-3,.ps-4,.ps-5{padding-left:0!important}
+.rounded-end,.rounded-end-1,.rounded-end-2,.rounded-end-3,.rounded-end-4,.rounded-end-5,.rounded-end-circle,
+.rounded-end-pill{border-top-right-radius:0!important}
+.rounded-end,.rounded-end-1,.rounded-end-2,.rounded-end-3,.rounded-end-4,.rounded-end-5,.rounded-end-circle,
+.rounded-end-pill{border-bottom-right-radius:0!important}
+.rounded-start,.rounded-start-1,.rounded-start-2,.rounded-start-3,.rounded-start-4,.rounded-start-5,
+.rounded-start-circle,.rounded-start-pill{border-bottom-left-radius:0!important}
+.rounded-start,.rounded-start-1,.rounded-start-2,.rounded-start-3,.rounded-start-4,.rounded-start-5,
+.rounded-start-circle,.rounded-start-pill{border-top-left-radius:0!important}
+@media (min-width:576px) {
+  .offset-sm-1,.offset-sm-2,.offset-sm-3,.offset-sm-4,.offset-sm-5,.offset-sm-6,.offset-sm-7,.offset-sm-8,
+  .offset-sm-9,.offset-sm-10,.offset-sm-11{margin-left:0}
+  .me-sm-1,.me-sm-2,.me-sm-3,.me-sm-4,.me-sm-5,.me-sm-auto{margin-right:0!important}
+  .ms-sm-1,.ms-sm-2,.ms-sm-3,.ms-sm-4,.ms-sm-5,.ms-sm-auto{margin-left:0!important}
+  .pe-sm-1,.pe-sm-2,.pe-sm-3,.pe-sm-4,.pe-sm-5{padding-right:0!important}
+  .ps-sm-1,.ps-sm-2,.ps-sm-3,.ps-sm-4,.ps-sm-5{padding-left:0!important}
+}
+@media (min-width:768px) {
+  .offset-md-1,.offset-md-2,.offset-md-3,.offset-md-4,.offset-md-5,.offset-md-6,.offset-md-7,.offset-md-8,
+  .offset-md-9,.offset-md-10,.offset-md-11{margin-left:0}
+  .me-md-1,.me-md-2,.me-md-3,.me-md-4,.me-md-5,.me-md-auto{margin-right:0!important}
+  .ms-md-1,.ms-md-2,.ms-md-3,.ms-md-4,.ms-md-5,.ms-md-auto{margin-left:0!important}
+  .pe-md-1,.pe-md-2,.pe-md-3,.pe-md-4,.pe-md-5{padding-right:0!important}
+  .ps-md-1,.ps-md-2,.ps-md-3,.ps-md-4,.ps-md-5{padding-left:0!important}
+}
+@media (min-width:992px) {
+  .offset-lg-1,.offset-lg-2,.offset-lg-3,.offset-lg-4,.offset-lg-5,.offset-lg-6,.offset-lg-7,.offset-lg-8,
+  .offset-lg-9,.offset-lg-10,.offset-lg-11{margin-left:0}
+  .me-lg-1,.me-lg-2,.me-lg-3,.me-lg-4,.me-lg-5,.me-lg-auto{margin-right:0!important}
+  .ms-lg-1,.ms-lg-2,.ms-lg-3,.ms-lg-4,.ms-lg-5,.ms-lg-auto{margin-left:0!important}
+  .pe-lg-1,.pe-lg-2,.pe-lg-3,.pe-lg-4,.pe-lg-5{padding-right:0!important}
+  .ps-lg-1,.ps-lg-2,.ps-lg-3,.ps-lg-4,.ps-lg-5{padding-left:0!important}
+}
+@media (min-width:1200px) {
+  .offset-xl-1,.offset-xl-2,.offset-xl-3,.offset-xl-4,.offset-xl-5,.offset-xl-6,.offset-xl-7,.offset-xl-8,
+  .offset-xl-9,.offset-xl-10,.offset-xl-11{margin-left:0}
+  .me-xl-1,.me-xl-2,.me-xl-3,.me-xl-4,.me-xl-5,.me-xl-auto{margin-right:0!important}
+  .ms-xl-1,.ms-xl-2,.ms-xl-3,.ms-xl-4,.ms-xl-5,.ms-xl-auto{margin-left:0!important}
+  .pe-xl-1,.pe-xl-2,.pe-xl-3,.pe-xl-4,.pe-xl-5{padding-right:0!important}
+  .ps-xl-1,.ps-xl-2,.ps-xl-3,.ps-xl-4,.ps-xl-5{padding-left:0!important}
+}
+@media (min-width:1400px) {
+  .offset-xxl-1,.offset-xxl-2,.offset-xxl-3,.offset-xxl-4,.offset-xxl-5,.offset-xxl-6,.offset-xxl-7,
+  .offset-xxl-8,.offset-xxl-9,.offset-xxl-10,.offset-xxl-11{margin-left:0}
+  .me-xxl-1,.me-xxl-2,.me-xxl-3,.me-xxl-4,.me-xxl-5,.me-xxl-auto{margin-right:0!important}
+  .ms-xxl-1,.ms-xxl-2,.ms-xxl-3,.ms-xxl-4,.ms-xxl-5,.ms-xxl-auto{margin-left:0!important}
+  .pe-xxl-1,.pe-xxl-2,.pe-xxl-3,.pe-xxl-4,.pe-xxl-5{padding-right:0!important}
+  .ps-xxl-1,.ps-xxl-2,.ps-xxl-3,.ps-xxl-4,.ps-xxl-5{padding-left:0!important}
+}
+
+/* -- 2) apply the mirrored side -------------------------------------------- */
+.offset-1{margin-right:8.33333333%}
+.offset-2{margin-right:16.66666667%}
+.offset-3{margin-right:25%}
+.offset-4{margin-right:33.33333333%}
+.offset-5{margin-right:41.66666667%}
+.offset-6{margin-right:50%}
+.offset-7{margin-right:58.33333333%}
+.offset-8{margin-right:66.66666667%}
+.offset-9{margin-right:75%}
+.offset-10{margin-right:83.33333333%}
+.offset-11{margin-right:91.66666667%}
+@media (min-width:576px) {
+  .offset-sm-0{margin-right:0}
+  .offset-sm-1{margin-right:8.33333333%}
+  .offset-sm-2{margin-right:16.66666667%}
+  .offset-sm-3{margin-right:25%}
+  .offset-sm-4{margin-right:33.33333333%}
+  .offset-sm-5{margin-right:41.66666667%}
+  .offset-sm-6{margin-right:50%}
+  .offset-sm-7{margin-right:58.33333333%}
+  .offset-sm-8{margin-right:66.66666667%}
+  .offset-sm-9{margin-right:75%}
+  .offset-sm-10{margin-right:83.33333333%}
+  .offset-sm-11{margin-right:91.66666667%}
+}
+@media (min-width:768px) {
+  .offset-md-0{margin-right:0}
+  .offset-md-1{margin-right:8.33333333%}
+  .offset-md-2{margin-right:16.66666667%}
+  .offset-md-3{margin-right:25%}
+  .offset-md-4{margin-right:33.33333333%}
+  .offset-md-5{margin-right:41.66666667%}
+  .offset-md-6{margin-right:50%}
+  .offset-md-7{margin-right:58.33333333%}
+  .offset-md-8{margin-right:66.66666667%}
+  .offset-md-9{margin-right:75%}
+  .offset-md-10{margin-right:83.33333333%}
+  .offset-md-11{margin-right:91.66666667%}
+}
+@media (min-width:992px) {
+  .offset-lg-0{margin-right:0}
+  .offset-lg-1{margin-right:8.33333333%}
+  .offset-lg-2{margin-right:16.66666667%}
+  .offset-lg-3{margin-right:25%}
+  .offset-lg-4{margin-right:33.33333333%}
+  .offset-lg-5{margin-right:41.66666667%}
+  .offset-lg-6{margin-right:50%}
+  .offset-lg-7{margin-right:58.33333333%}
+  .offset-lg-8{margin-right:66.66666667%}
+  .offset-lg-9{margin-right:75%}
+  .offset-lg-10{margin-right:83.33333333%}
+  .offset-lg-11{margin-right:91.66666667%}
+}
+@media (min-width:1200px) {
+  .offset-xl-0{margin-right:0}
+  .offset-xl-1{margin-right:8.33333333%}
+  .offset-xl-2{margin-right:16.66666667%}
+  .offset-xl-3{margin-right:25%}
+  .offset-xl-4{margin-right:33.33333333%}
+  .offset-xl-5{margin-right:41.66666667%}
+  .offset-xl-6{margin-right:50%}
+  .offset-xl-7{margin-right:58.33333333%}
+  .offset-xl-8{margin-right:66.66666667%}
+  .offset-xl-9{margin-right:75%}
+  .offset-xl-10{margin-right:83.33333333%}
+  .offset-xl-11{margin-right:91.66666667%}
+}
+@media (min-width:1400px) {
+  .offset-xxl-0{margin-right:0}
+  .offset-xxl-1{margin-right:8.33333333%}
+  .offset-xxl-2{margin-right:16.66666667%}
+  .offset-xxl-3{margin-right:25%}
+  .offset-xxl-4{margin-right:33.33333333%}
+  .offset-xxl-5{margin-right:41.66666667%}
+  .offset-xxl-6{margin-right:50%}
+  .offset-xxl-7{margin-right:58.33333333%}
+  .offset-xxl-8{margin-right:66.66666667%}
+  .offset-xxl-9{margin-right:75%}
+  .offset-xxl-10{margin-right:83.33333333%}
+  .offset-xxl-11{margin-right:91.66666667%}
+}
+.float-start{float:right!important}
+.float-end{float:left!important}
+.start-0{right:0!important}
+.start-50{right:50%!important}
+.start-100{right:100%!important}
+.end-0{left:0!important}
+.end-50{left:50%!important}
+.end-100{left:100%!important}
+.translate-middle{transform:translate(50%,-50%)!important}
+.translate-middle-x{transform:translateX(50%)!important}
+.border-end{border-left:var(--bs-border-width) var(--bs-border-style) var(--bs-border-color)!important}
+.border-end-0{border-left:0!important}
+.border-start{border-right:var(--bs-border-width) var(--bs-border-style) var(--bs-border-color)!important}
+.border-start-0{border-right:0!important}
+.me-0{margin-left:0!important}
+.me-1{margin-left:.25rem!important}
+.me-2{margin-left:.5rem!important}
+.me-3{margin-left:1rem!important}
+.me-4{margin-left:1.5rem!important}
+.me-5{margin-left:3rem!important}
+.me-auto{margin-left:auto!important}
+.ms-0{margin-right:0!important}
+.ms-1{margin-right:.25rem!important}
+.ms-2{margin-right:.5rem!important}
+.ms-3{margin-right:1rem!important}
+.ms-4{margin-right:1.5rem!important}
+.ms-5{margin-right:3rem!important}
+.ms-auto{margin-right:auto!important}
+.pe-0{padding-left:0!important}
+.pe-1{padding-left:.25rem!important}
+.pe-2{padding-left:.5rem!important}
+.pe-3{padding-left:1rem!important}
+.pe-4{padding-left:1.5rem!important}
+.pe-5{padding-left:3rem!important}
+.ps-0{padding-right:0!important}
+.ps-1{padding-right:.25rem!important}
+.ps-2{padding-right:.5rem!important}
+.ps-3{padding-right:1rem!important}
+.ps-4{padding-right:1.5rem!important}
+.ps-5{padding-right:3rem!important}
+.text-start{text-align:right!important}
+.text-end{text-align:left!important}
+.rounded-end{border-top-left-radius:var(--bs-border-radius)!important;border-bottom-left-radius:var(--bs-border-radius)!important}
+.rounded-end-0{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
+.rounded-end-1{border-top-left-radius:var(--bs-border-radius-sm)!important;border-bottom-left-radius:var(--bs-border-radius-sm)!important}
+.rounded-end-2{border-top-left-radius:var(--bs-border-radius)!important;border-bottom-left-radius:var(--bs-border-radius)!important}
+.rounded-end-3{border-top-left-radius:var(--bs-border-radius-lg)!important;border-bottom-left-radius:var(--bs-border-radius-lg)!important}
+.rounded-end-4{border-top-left-radius:var(--bs-border-radius-xl)!important;border-bottom-left-radius:var(--bs-border-radius-xl)!important}
+.rounded-end-5{border-top-left-radius:var(--bs-border-radius-xxl)!important;border-bottom-left-radius:var(--bs-border-radius-xxl)!important}
+.rounded-end-circle{border-top-left-radius:50%!important;border-bottom-left-radius:50%!important}
+.rounded-end-pill{border-top-left-radius:var(--bs-border-radius-pill)!important;border-bottom-left-radius:var(--bs-border-radius-pill)!important}
+.rounded-start{border-bottom-right-radius:var(--bs-border-radius)!important;border-top-right-radius:var(--bs-border-radius)!important}
+.rounded-start-0{border-bottom-right-radius:0!important;border-top-right-radius:0!important}
+.rounded-start-1{border-bottom-right-radius:var(--bs-border-radius-sm)!important;border-top-right-radius:var(--bs-border-radius-sm)!important}
+.rounded-start-2{border-bottom-right-radius:var(--bs-border-radius)!important;border-top-right-radius:var(--bs-border-radius)!important}
+.rounded-start-3{border-bottom-right-radius:var(--bs-border-radius-lg)!important;border-top-right-radius:var(--bs-border-radius-lg)!important}
+.rounded-start-4{border-bottom-right-radius:var(--bs-border-radius-xl)!important;border-top-right-radius:var(--bs-border-radius-xl)!important}
+.rounded-start-5{border-bottom-right-radius:var(--bs-border-radius-xxl)!important;border-top-right-radius:var(--bs-border-radius-xxl)!important}
+.rounded-start-circle{border-bottom-right-radius:50%!important;border-top-right-radius:50%!important}
+.rounded-start-pill{border-bottom-right-radius:var(--bs-border-radius-pill)!important;border-top-right-radius:var(--bs-border-radius-pill)!important}
+@media (min-width:576px) {
+  .float-sm-start{float:right!important}
+  .float-sm-end{float:left!important}
+  .me-sm-0{margin-left:0!important}
+  .me-sm-1{margin-left:.25rem!important}
+  .me-sm-2{margin-left:.5rem!important}
+  .me-sm-3{margin-left:1rem!important}
+  .me-sm-4{margin-left:1.5rem!important}
+  .me-sm-5{margin-left:3rem!important}
+  .me-sm-auto{margin-left:auto!important}
+  .ms-sm-0{margin-right:0!important}
+  .ms-sm-1{margin-right:.25rem!important}
+  .ms-sm-2{margin-right:.5rem!important}
+  .ms-sm-3{margin-right:1rem!important}
+  .ms-sm-4{margin-right:1.5rem!important}
+  .ms-sm-5{margin-right:3rem!important}
+  .ms-sm-auto{margin-right:auto!important}
+  .pe-sm-0{padding-left:0!important}
+  .pe-sm-1{padding-left:.25rem!important}
+  .pe-sm-2{padding-left:.5rem!important}
+  .pe-sm-3{padding-left:1rem!important}
+  .pe-sm-4{padding-left:1.5rem!important}
+  .pe-sm-5{padding-left:3rem!important}
+  .ps-sm-0{padding-right:0!important}
+  .ps-sm-1{padding-right:.25rem!important}
+  .ps-sm-2{padding-right:.5rem!important}
+  .ps-sm-3{padding-right:1rem!important}
+  .ps-sm-4{padding-right:1.5rem!important}
+  .ps-sm-5{padding-right:3rem!important}
+  .text-sm-start{text-align:right!important}
+  .text-sm-end{text-align:left!important}
+}
+@media (min-width:768px) {
+  .float-md-start{float:right!important}
+  .float-md-end{float:left!important}
+  .me-md-0{margin-left:0!important}
+  .me-md-1{margin-left:.25rem!important}
+  .me-md-2{margin-left:.5rem!important}
+  .me-md-3{margin-left:1rem!important}
+  .me-md-4{margin-left:1.5rem!important}
+  .me-md-5{margin-left:3rem!important}
+  .me-md-auto{margin-left:auto!important}
+  .ms-md-0{margin-right:0!important}
+  .ms-md-1{margin-right:.25rem!important}
+  .ms-md-2{margin-right:.5rem!important}
+  .ms-md-3{margin-right:1rem!important}
+  .ms-md-4{margin-right:1.5rem!important}
+  .ms-md-5{margin-right:3rem!important}
+  .ms-md-auto{margin-right:auto!important}
+  .pe-md-0{padding-left:0!important}
+  .pe-md-1{padding-left:.25rem!important}
+  .pe-md-2{padding-left:.5rem!important}
+  .pe-md-3{padding-left:1rem!important}
+  .pe-md-4{padding-left:1.5rem!important}
+  .pe-md-5{padding-left:3rem!important}
+  .ps-md-0{padding-right:0!important}
+  .ps-md-1{padding-right:.25rem!important}
+  .ps-md-2{padding-right:.5rem!important}
+  .ps-md-3{padding-right:1rem!important}
+  .ps-md-4{padding-right:1.5rem!important}
+  .ps-md-5{padding-right:3rem!important}
+  .text-md-start{text-align:right!important}
+  .text-md-end{text-align:left!important}
+}
+@media (min-width:992px) {
+  .float-lg-start{float:right!important}
+  .float-lg-end{float:left!important}
+  .me-lg-0{margin-left:0!important}
+  .me-lg-1{margin-left:.25rem!important}
+  .me-lg-2{margin-left:.5rem!important}
+  .me-lg-3{margin-left:1rem!important}
+  .me-lg-4{margin-left:1.5rem!important}
+  .me-lg-5{margin-left:3rem!important}
+  .me-lg-auto{margin-left:auto!important}
+  .ms-lg-0{margin-right:0!important}
+  .ms-lg-1{margin-right:.25rem!important}
+  .ms-lg-2{margin-right:.5rem!important}
+  .ms-lg-3{margin-right:1rem!important}
+  .ms-lg-4{margin-right:1.5rem!important}
+  .ms-lg-5{margin-right:3rem!important}
+  .ms-lg-auto{margin-right:auto!important}
+  .pe-lg-0{padding-left:0!important}
+  .pe-lg-1{padding-left:.25rem!important}
+  .pe-lg-2{padding-left:.5rem!important}
+  .pe-lg-3{padding-left:1rem!important}
+  .pe-lg-4{padding-left:1.5rem!important}
+  .pe-lg-5{padding-left:3rem!important}
+  .ps-lg-0{padding-right:0!important}
+  .ps-lg-1{padding-right:.25rem!important}
+  .ps-lg-2{padding-right:.5rem!important}
+  .ps-lg-3{padding-right:1rem!important}
+  .ps-lg-4{padding-right:1.5rem!important}
+  .ps-lg-5{padding-right:3rem!important}
+  .text-lg-start{text-align:right!important}
+  .text-lg-end{text-align:left!important}
+}
+@media (min-width:1200px) {
+  .float-xl-start{float:right!important}
+  .float-xl-end{float:left!important}
+  .me-xl-0{margin-left:0!important}
+  .me-xl-1{margin-left:.25rem!important}
+  .me-xl-2{margin-left:.5rem!important}
+  .me-xl-3{margin-left:1rem!important}
+  .me-xl-4{margin-left:1.5rem!important}
+  .me-xl-5{margin-left:3rem!important}
+  .me-xl-auto{margin-left:auto!important}
+  .ms-xl-0{margin-right:0!important}
+  .ms-xl-1{margin-right:.25rem!important}
+  .ms-xl-2{margin-right:.5rem!important}
+  .ms-xl-3{margin-right:1rem!important}
+  .ms-xl-4{margin-right:1.5rem!important}
+  .ms-xl-5{margin-right:3rem!important}
+  .ms-xl-auto{margin-right:auto!important}
+  .pe-xl-0{padding-left:0!important}
+  .pe-xl-1{padding-left:.25rem!important}
+  .pe-xl-2{padding-left:.5rem!important}
+  .pe-xl-3{padding-left:1rem!important}
+  .pe-xl-4{padding-left:1.5rem!important}
+  .pe-xl-5{padding-left:3rem!important}
+  .ps-xl-0{padding-right:0!important}
+  .ps-xl-1{padding-right:.25rem!important}
+  .ps-xl-2{padding-right:.5rem!important}
+  .ps-xl-3{padding-right:1rem!important}
+  .ps-xl-4{padding-right:1.5rem!important}
+  .ps-xl-5{padding-right:3rem!important}
+  .text-xl-start{text-align:right!important}
+  .text-xl-end{text-align:left!important}
+}
+@media (min-width:1400px) {
+  .float-xxl-start{float:right!important}
+  .float-xxl-end{float:left!important}
+  .me-xxl-0{margin-left:0!important}
+  .me-xxl-1{margin-left:.25rem!important}
+  .me-xxl-2{margin-left:.5rem!important}
+  .me-xxl-3{margin-left:1rem!important}
+  .me-xxl-4{margin-left:1.5rem!important}
+  .me-xxl-5{margin-left:3rem!important}
+  .me-xxl-auto{margin-left:auto!important}
+  .ms-xxl-0{margin-right:0!important}
+  .ms-xxl-1{margin-right:.25rem!important}
+  .ms-xxl-2{margin-right:.5rem!important}
+  .ms-xxl-3{margin-right:1rem!important}
+  .ms-xxl-4{margin-right:1.5rem!important}
+  .ms-xxl-5{margin-right:3rem!important}
+  .ms-xxl-auto{margin-right:auto!important}
+  .pe-xxl-0{padding-left:0!important}
+  .pe-xxl-1{padding-left:.25rem!important}
+  .pe-xxl-2{padding-left:.5rem!important}
+  .pe-xxl-3{padding-left:1rem!important}
+  .pe-xxl-4{padding-left:1.5rem!important}
+  .pe-xxl-5{padding-left:3rem!important}
+  .ps-xxl-0{padding-right:0!important}
+  .ps-xxl-1{padding-right:.25rem!important}
+  .ps-xxl-2{padding-right:.5rem!important}
+  .ps-xxl-3{padding-right:1rem!important}
+  .ps-xxl-4{padding-right:1.5rem!important}
+  .ps-xxl-5{padding-right:3rem!important}
+  .text-xxl-start{text-align:right!important}
+  .text-xxl-end{text-align:left!important}
+}

@@ -1,0 +1,22 @@
+# Arabic translation of the "cake" domain keys used by templates/Error.
+msgid ""
+msgstr ""
+"Project-Id-Version: B2BMates\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+#: templates/Error/error400.php
+#: templates/Error/error500.php
+msgid "Error"
+msgstr "خطأ"
+
+#: templates/Error/error400.php
+msgid "The requested address {0} was not found on this server."
+msgstr "العنوان المطلوب {0} غير موجود على هذا الخادم."
+
+#: templates/Error/error500.php
+msgid "An Internal Error Has Occurred."
+msgstr "حدث خطأ داخلي."

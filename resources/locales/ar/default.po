@@ -1,0 +1,4625 @@
+# Arabic translation of the B2BMates front end.
+# Covers the keys used by the public layout, templates, elements and the
+# non-admin controllers. Admin panel keys are not included.
+msgid ""
+msgstr ""
+"Project-Id-Version: B2BMates\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+#------------------------------------------------------------
+# config/bootstrap.php
+#------------------------------------------------------------
+
+#: config/bootstrap.php
+msgid "Text"
+msgstr "نص"
+
+#: config/bootstrap.php
+msgid "Image"
+msgstr "صورة"
+
+#: config/bootstrap.php
+msgid "Audio"
+msgstr "مقطع صوتي"
+
+#: config/bootstrap.php
+msgid "Video"
+msgstr "فيديو"
+
+#: config/bootstrap.php
+msgid "Document"
+msgstr "مستند"
+
+#: config/bootstrap.php
+#: templates/Users/dashboard.php
+msgid "Location"
+msgstr "موقع"
+
+#: config/bootstrap.php
+msgid "Button Reply"
+msgstr "رد بزر"
+
+#: config/bootstrap.php
+msgid "Greeting"
+msgstr "تحية"
+
+#: config/bootstrap.php
+msgid "Service Inquiry"
+msgstr "استفسار عن خدمة"
+
+#: config/bootstrap.php
+msgid "Pricing Inquiry"
+msgstr "استفسار عن الأسعار"
+
+#: config/bootstrap.php
+msgid "Partnership"
+msgstr "شراكة"
+
+#: config/bootstrap.php
+msgid "Hiring"
+msgstr "توظيف"
+
+#: config/bootstrap.php
+msgid "Followup"
+msgstr "متابعة"
+
+#: config/bootstrap.php
+msgid "Complaint"
+msgstr "شكوى"
+
+#: config/bootstrap.php
+msgid "Off Topic"
+msgstr "خارج الموضوع"
+
+#: config/bootstrap.php
+msgid "Escalation Needed"
+msgstr "يحتاج إلى تصعيد"
+
+#: config/bootstrap.php
+msgid "Meeting Booking"
+msgstr "حجز اجتماع"
+
+#------------------------------------------------------------
+# src/Controller/AppController.php
+#------------------------------------------------------------
+
+#: src/Controller/AppController.php
+msgid "not_allowed"
+msgstr "غير مسموح لك بالوصول إلى هذه الصفحة"
+
+#------------------------------------------------------------
+# src/Controller/ArticlesController.php
+#------------------------------------------------------------
+
+#: src/Controller/ArticlesController.php
+#: templates/Articles/index.php
+msgid "Articles Management"
+msgstr "إدارة المقالات"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/CategoriesController.php
+#: src/Controller/CompaniesController.php
+#: src/Controller/ConfigsController.php
+#: src/Controller/WorkersController.php
+msgid "Operation failed"
+msgstr "فشلت العملية"
+
+#: src/Controller/ArticlesController.php
+#: templates/Articles/save.php
+#: templates/Articles/view.php
+#: templates/Users/dashboard.php
+msgid "Edit Article"
+msgstr "تعديل المقال"
+
+#: src/Controller/ArticlesController.php
+#: templates/Articles/index.php
+msgid "Add Article"
+msgstr "إضافة مقال"
+
+#: src/Controller/ArticlesController.php
+msgid "Upload failed"
+msgstr "فشل رفع الملف"
+
+#: src/Controller/ArticlesController.php
+msgid "No image data"
+msgstr "لا توجد بيانات للصورة"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/CategoriesController.php
+#: src/Controller/CompaniesController.php
+#: src/Controller/ConfigsController.php
+#: src/Controller/WorkersController.php
+msgid "Operation successful"
+msgstr "تمت العملية بنجاح"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/CategoriesController.php
+#: src/Controller/ConfigsController.php
+msgid "Record deleted successfully"
+msgstr "تم حذف السجل بنجاح"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/CategoriesController.php
+#: src/Controller/ConfigsController.php
+msgid "Delete failed"
+msgstr "فشل الحذف"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/ConfigsController.php
+#: src/Controller/CategoriesController.php
+msgid "Record updated successfully"
+msgstr "تم تحديث السجل بنجاح"
+
+#: src/Controller/ArticlesController.php
+#: src/Controller/ConfigsController.php
+msgid "Record created successfully"
+msgstr "تم إنشاء السجل بنجاح"
+
+#------------------------------------------------------------
+# src/Controller/CompaniesController.php
+#------------------------------------------------------------
+
+#: src/Controller/CompaniesController.php
+msgid "Discover Companies & Providers"
+msgstr "اكتشف الشركات ومزودي الخدمات"
+
+#: src/Controller/CompaniesController.php
+msgid "Business profile saved successfully!"
+msgstr "تم حفظ ملف النشاط التجاري بنجاح!"
+
+#: src/Controller/CompaniesController.php
+msgid "Could not save business profile. Please check inputs."
+msgstr "تعذر حفظ ملف النشاط التجاري. يرجى التحقق من البيانات المدخلة."
+
+#: src/Controller/CompaniesController.php
+msgid "Company deleted successfully"
+msgstr "تم حذف الشركة بنجاح"
+
+#: src/Controller/CompaniesController.php
+msgid "Failed to delete company"
+msgstr "فشل حذف الشركة"
+
+#------------------------------------------------------------
+# src/Controller/Component/DoComponent.php
+#------------------------------------------------------------
+
+#: src/Controller/Component/DoComponent.php
+msgid "schoolizer"
+msgstr "B2BMates"
+
+#------------------------------------------------------------
+# src/Controller/ConfigsController.php
+#------------------------------------------------------------
+
+#: src/Controller/ConfigsController.php
+#: templates/Configs/index.php
+msgid "Configs Management"
+msgstr "إدارة الإعدادات"
+
+#: src/Controller/ConfigsController.php
+msgid "getTranslation fail"
+msgstr "فشل جلب الترجمة"
+
+#: src/Controller/ConfigsController.php
+msgid "Article added successfully"
+msgstr "تمت إضافة المقال بنجاح"
+
+#: src/Controller/ConfigsController.php
+msgid "Article adding fail"
+msgstr "فشلت إضافة المقال"
+
+#: src/Controller/ConfigsController.php
+msgid "aiAnalyzer: Invalid API Key"
+msgstr "المحلل الذكي: مفتاح API غير صالح"
+
+#: src/Controller/ConfigsController.php
+msgid "Request failed"
+msgstr "فشل الطلب"
+
+#------------------------------------------------------------
+# src/Controller/TmpltsController.php
+#------------------------------------------------------------
+
+#: src/Controller/TmpltsController.php
+msgid "Template not found"
+msgstr "القالب غير موجود"
+
+#: src/Controller/TmpltsController.php
+msgid "Business Card Templates"
+msgstr "قوالب بطاقات الأعمال"
+
+#: src/Controller/TmpltsController.php
+msgid "Could not select this template"
+msgstr "تعذر اختيار هذا القالب"
+
+#: src/Controller/TmpltsController.php
+msgid "Business card not found"
+msgstr "بطاقة الأعمال غير موجودة"
+
+#: src/Controller/TmpltsController.php
+#: templates/element/header.php
+msgid "Business Card"
+msgstr "بطاقة الأعمال"
+
+#------------------------------------------------------------
+# src/Controller/UsersController.php
+#------------------------------------------------------------
+
+#: src/Controller/UsersController.php
+msgid "Login failed, correct your entries and try again"
+msgstr "فشل تسجيل الدخول، صحّح بياناتك وحاول مرة أخرى"
+
+#: src/Controller/UsersController.php
+msgid "Please, change your password"
+msgstr "يرجى تغيير كلمة المرور"
+
+#: src/Controller/UsersController.php
+msgid "invalid_link"
+msgstr "الرابط غير صالح"
+
+#: src/Controller/UsersController.php
+msgid "expired_link"
+msgstr "انتهت صلاحية الرابط"
+
+#: src/Controller/UsersController.php
+msgid "Welcome back, your account activated successfully"
+msgstr "مرحبًا بعودتك، تم تفعيل حسابك بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Welcome back"
+msgstr "مرحبًا بعودتك"
+
+#: src/Controller/UsersController.php
+msgid "New account"
+msgstr "حساب جديد"
+
+#: src/Controller/UsersController.php
+msgid "account_activated"
+msgstr "تم تفعيل حسابك بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "error_activated_msg"
+msgstr "تعذر تفعيل الحساب، الرابط غير صالح أو انتهت صلاحيته"
+
+#: src/Controller/UsersController.php
+msgid "Reset your password"
+msgstr "إعادة تعيين كلمة المرور"
+
+#: src/Controller/UsersController.php
+msgid "Email sent successfully"
+msgstr "تم إرسال البريد الإلكتروني بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Wrong Email"
+msgstr "البريد الإلكتروني غير صحيح"
+
+#: src/Controller/UsersController.php
+msgid "New Password"
+msgstr "كلمة المرور الجديدة"
+
+#: src/Controller/UsersController.php
+msgid "please_change_your_password"
+msgstr "يرجى تغيير كلمة المرور"
+
+#: src/Controller/UsersController.php
+msgid "Profile updated successfully"
+msgstr "تم تحديث الملف الشخصي بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Failed to update profile"
+msgstr "فشل تحديث الملف الشخصي"
+
+#: src/Controller/UsersController.php
+msgid "Company profile saved successfully"
+msgstr "تم حفظ ملف الشركة بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Failed to save company profile"
+msgstr "فشل حفظ ملف الشركة"
+
+#: src/Controller/UsersController.php
+msgid "Please enter the name shown on your card"
+msgstr "يرجى إدخال الاسم الذي يظهر على بطاقتك"
+
+#: src/Controller/UsersController.php
+msgid "Please choose a template for your card"
+msgstr "يرجى اختيار قالب لبطاقتك"
+
+#: src/Controller/UsersController.php
+#: templates/Users/dashboard.php
+msgid "The logo must be a PNG, JPG or WebP image of up to 2 MB"
+msgstr "يجب أن يكون الشعار صورة بصيغة PNG أو JPG أو WebP وبحجم لا يتجاوز 2 ميغابايت"
+
+#: src/Controller/UsersController.php
+msgid "Failed to save your business card"
+msgstr "فشل حفظ بطاقة أعمالك"
+
+#: src/Controller/UsersController.php
+msgid "Your business card is saved and live"
+msgstr "تم حفظ بطاقة أعمالك وهي منشورة الآن"
+
+#: src/Controller/UsersController.php
+msgid "Article not found or access denied"
+msgstr "المقال غير موجود أو لا تملك صلاحية الوصول إليه"
+
+#: src/Controller/UsersController.php
+msgid "Article saved successfully"
+msgstr "تم حفظ المقال بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Failed to save article"
+msgstr "فشل حفظ المقال"
+
+#: src/Controller/UsersController.php
+msgid "Article deleted"
+msgstr "تم حذف المقال"
+
+#: src/Controller/UsersController.php
+msgid "Article not found"
+msgstr "المقال غير موجود"
+
+#: src/Controller/UsersController.php
+msgid "Contact not found"
+msgstr "جهة الاتصال غير موجودة"
+
+#: src/Controller/UsersController.php
+msgid "Contact saved successfully"
+msgstr "تم حفظ جهة الاتصال بنجاح"
+
+#: src/Controller/UsersController.php
+msgid "Failed to save contact"
+msgstr "فشل حفظ جهة الاتصال"
+
+#: src/Controller/UsersController.php
+msgid "Contact deleted"
+msgstr "تم حذف جهة الاتصال"
+
+#: src/Controller/UsersController.php
+msgid "User Dashboard"
+msgstr "لوحة تحكم المستخدم"
+
+#------------------------------------------------------------
+# src/Controller/WorkersController.php
+#------------------------------------------------------------
+
+#: src/Controller/WorkersController.php
+msgid "Discover Workers & Talents Directory"
+msgstr "اكتشف دليل الكفاءات والمواهب"
+
+#: src/Controller/WorkersController.php
+msgid "Talent Profile & CV"
+msgstr "ملف الكفاءة والسيرة الذاتية"
+
+#: src/Controller/WorkersController.php
+msgid "Worker profile & CV saved successfully!"
+msgstr "تم حفظ ملف الكفاءة والسيرة الذاتية بنجاح!"
+
+#: src/Controller/WorkersController.php
+msgid "Could not save worker profile. Please check inputs."
+msgstr "تعذر حفظ ملف الكفاءة. يرجى التحقق من البيانات المدخلة."
+
+#: src/Controller/WorkersController.php
+msgid "Worker removed successfully"
+msgstr "تم حذف ملف الكفاءة بنجاح"
+
+#: src/Controller/WorkersController.php
+msgid "Failed to remove worker"
+msgstr "فشل حذف ملف الكفاءة"
+
+#------------------------------------------------------------
+# src/Model/Table/WorkersTable.php
+#------------------------------------------------------------
+
+#: src/Model/Table/WorkersTable.php
+msgid "Please enter worker name"
+msgstr "يرجى إدخال اسم صاحب الملف"
+
+#------------------------------------------------------------
+# src/View/Helper/DoHelper.php
+#------------------------------------------------------------
+
+#: src/View/Helper/DoHelper.php
+msgid "CaptchaCode"
+msgstr "رمز التحقق"
+
+#: src/View/Helper/DoHelper.php
+msgid "click_to_refresh"
+msgstr "انقر للتحديث"
+
+#------------------------------------------------------------
+# templates/Articles/index.php
+#------------------------------------------------------------
+
+#: templates/Articles/index.php
+msgid "Search articles..."
+msgstr "ابحث في المقالات..."
+
+#: templates/Articles/index.php
+msgid "All Languages"
+msgstr "كل اللغات"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+msgid "All Status"
+msgstr "كل الحالات"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+#: templates/layout/default.php
+msgid "Delete"
+msgstr "حذف"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+msgid "Enable"
+msgstr "تفعيل"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+msgid "Disable"
+msgstr "تعطيل"
+
+#: templates/Articles/index.php
+#: templates/Users/dashboard.php
+msgid "Title"
+msgstr "العنوان"
+
+#: templates/Articles/index.php
+#: templates/Users/dashboard.php
+msgid "Company"
+msgstr "الشركة"
+
+#: templates/Articles/index.php
+msgid "Photo"
+msgstr "الصورة"
+
+#: templates/Articles/index.php
+#: templates/Users/dashboard.php
+msgid "Created"
+msgstr "تاريخ الإنشاء"
+
+#: templates/Articles/index.php
+#: templates/Articles/save.php
+#: templates/Categories/index.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+msgid "Status"
+msgstr "الحالة"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: templates/Articles/index.php
+#: templates/Configs/index.php
+msgid "No records found"
+msgstr "لا توجد سجلات"
+
+#------------------------------------------------------------
+# templates/Articles/save.php
+#------------------------------------------------------------
+
+#: templates/Articles/save.php
+msgid "Add New Article"
+msgstr "إضافة مقال جديد"
+
+#: templates/Articles/save.php
+#: templates/Users/dashboard.php
+msgid "Save Article"
+msgstr "حفظ المقال"
+
+#: templates/Articles/save.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+msgid "Article Title"
+msgstr "عنوان المقال"
+
+#: templates/Articles/save.php
+msgid "Enter title here..."
+msgstr "أدخل العنوان هنا..."
+
+#: templates/Articles/save.php
+msgid "Article Photo"
+msgstr "صورة المقال"
+
+#: templates/Articles/save.php
+msgid "Upload photo"
+msgstr "رفع صورة"
+
+#: templates/Articles/save.php
+msgid "Article Body"
+msgstr "نص المقال"
+
+#: templates/Articles/save.php
+#: templates/Articles/view.php
+#: templates/Categories/index.php
+#: templates/Configs/index.php
+msgid "Enabled"
+msgstr "مفعّل"
+
+#: templates/Articles/save.php
+#: templates/Articles/view.php
+#: templates/Categories/index.php
+#: templates/Configs/index.php
+msgid "Disabled"
+msgstr "معطّل"
+
+#: templates/Articles/save.php
+msgid "Discard Changes"
+msgstr "تجاهل التغييرات"
+
+#------------------------------------------------------------
+# templates/Articles/view.php
+#------------------------------------------------------------
+
+#: templates/Articles/view.php
+msgid "Article Preview"
+msgstr "معاينة المقال"
+
+#: templates/Articles/view.php
+msgid "SEO Description"
+msgstr "وصف محركات البحث (SEO)"
+
+#: templates/Articles/view.php
+msgid "Tags / Keywords"
+msgstr "الوسوم / الكلمات المفتاحية"
+
+#: templates/Articles/view.php
+msgid "Original Source"
+msgstr "المصدر الأصلي"
+
+#------------------------------------------------------------
+# templates/Categories/index.php
+#------------------------------------------------------------
+
+#: templates/Categories/index.php
+msgid "Business Sectors"
+msgstr "قطاعات الأعمال"
+
+#: templates/Categories/index.php
+msgid "Explore Industries & Categories"
+msgstr "استكشف القطاعات والتصنيفات"
+
+#: templates/Categories/index.php
+msgid "Click on any category icon to discover top companies, service providers, and business cards filtered by specialty."
+msgstr "انقر على أيقونة أي تصنيف لاكتشاف أبرز الشركات ومزودي الخدمات وبطاقات الأعمال حسب التخصص."
+
+#: templates/Categories/index.php
+#: templates/layout/default.php
+msgid "Add Category"
+msgstr "إضافة تصنيف"
+
+#: templates/Categories/index.php
+msgid "Browse By Industry"
+msgstr "تصفح حسب القطاع"
+
+#: templates/Categories/index.php
+msgid "Main Categories"
+msgstr "التصنيفات الرئيسية"
+
+#: templates/Categories/index.php
+msgid "Sectors"
+msgstr "قطاعات"
+
+#: templates/Categories/index.php
+msgid "View Registered Companies"
+msgstr "عرض الشركات المسجلة"
+
+#: templates/Categories/index.php
+msgid "No categories found."
+msgstr "لا توجد تصنيفات."
+
+#: templates/Categories/index.php
+msgid "Category Name"
+msgstr "اسم التصنيف"
+
+#: templates/Categories/index.php
+msgid "e.g. Artificial Intelligence & Robotics"
+msgstr "مثال: الذكاء الاصطناعي والروبوتات"
+
+#: templates/Categories/index.php
+msgid "Parent Category"
+msgstr "التصنيف الأب"
+
+#: templates/Categories/index.php
+msgid "Root Category (No Parent)"
+msgstr "تصنيف رئيسي (بدون أب)"
+
+#: templates/Categories/index.php
+msgid "Priority / Order"
+msgstr "الأولوية / الترتيب"
+
+#: templates/Categories/index.php
+msgid "Icon Class"
+msgstr "صنف الأيقونة (Class)"
+
+#: templates/Categories/index.php
+#: templates/Companies/index.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: templates/Categories/index.php
+msgid "Save Category"
+msgstr "حفظ التصنيف"
+
+#------------------------------------------------------------
+# templates/Companies/index.php
+#------------------------------------------------------------
+
+#: templates/Companies/index.php
+msgid "Verified Directory"
+msgstr "دليل موثّق"
+
+#: templates/Companies/index.php
+msgid "Find Elite Companies & Services"
+msgstr "اعثر على نخبة الشركات والخدمات"
+
+#: templates/Companies/index.php
+msgid "Explore high-end businesses, accredited providers, and digital corporate profiles curated across various industries."
+msgstr "استكشف شركات رفيعة المستوى ومزودي خدمات معتمدين وملفات تعريفية رقمية للشركات مختارة من مختلف القطاعات."
+
+#: templates/Companies/index.php
+#: templates/element/header.php
+msgid "ADD YOUR BUSINESS"
+msgstr "أضف نشاطك التجاري"
+
+#: templates/Companies/index.php
+msgid "Search company name, keyword..."
+msgstr "ابحث باسم الشركة أو بكلمة مفتاحية..."
+
+#: templates/Companies/index.php
+#: templates/Workers/index.php
+msgid "All Categories"
+msgstr "كل التصنيفات"
+
+#: templates/Companies/index.php
+msgid "City (e.g. New York, Dubai)"
+msgstr "المدينة (مثال: نيويورك، دبي)"
+
+#: templates/Companies/index.php
+#: templates/Workers/index.php
+msgid "Filter"
+msgstr "تصفية"
+
+#: templates/Companies/index.php
+#: templates/Tmplts/index.php
+msgid "All"
+msgstr "الكل"
+
+#: templates/Companies/index.php
+msgid "Registered Companies"
+msgstr "الشركات المسجلة"
+
+#: templates/Companies/index.php
+msgid "Discover trusted enterprises with verified profiles and smart contact cards."
+msgstr "اكتشف شركات موثوقة بملفات تعريفية موثّقة وبطاقات اتصال ذكية."
+
+#: templates/Companies/index.php
+msgid "Sort by:"
+msgstr "ترتيب حسب:"
+
+#: templates/Companies/index.php
+msgid "Newest First"
+msgstr "الأحدث أولًا"
+
+#: templates/Companies/index.php
+msgid "Name (A-Z)"
+msgstr "الاسم (أ-ي)"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "City"
+msgstr "المدينة"
+
+#: templates/Companies/index.php
+#: templates/Companies/view.php
+#: templates/layout/default.php
+msgid "Business & Services"
+msgstr "أعمال وخدمات"
+
+#: templates/Companies/index.php
+#: templates/Companies/view.php
+#: templates/Workers/index.php
+#: templates/layout/default.php
+msgid "Global"
+msgstr "عالمي"
+
+#: templates/Companies/index.php
+#: templates/layout/default.php
+msgid "Verified business profile on B2BMates. Digital identity and corporate directory listing."
+msgstr "ملف نشاط تجاري موثّق على B2BMates. هوية رقمية وإدراج في دليل الشركات."
+
+#: templates/Companies/index.php
+msgid "Favorite"
+msgstr "المفضلة"
+
+#: templates/Companies/index.php
+#: templates/Configs/index.php
+#: templates/Users/dashboard.php
+#: templates/layout/default.php
+msgid "Edit"
+msgstr "تعديل"
+
+#: templates/Companies/index.php
+#: templates/layout/default.php
+msgid "View Profile"
+msgstr "عرض الملف"
+
+#: templates/Companies/index.php
+msgid "No companies found"
+msgstr "لا توجد شركات"
+
+#: templates/Companies/index.php
+msgid "Try adjusting your filter or search keywords."
+msgstr "جرّب تعديل عوامل التصفية أو كلمات البحث."
+
+#: templates/Companies/index.php
+#: templates/Workers/index.php
+msgid "Reset Filters"
+msgstr "إعادة ضبط التصفية"
+
+#: templates/Companies/index.php
+#: templates/Pages/home.php
+#: templates/layout/default.php
+msgid "Add Your Business"
+msgstr "أضف نشاطك التجاري"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+#: templates/layout/default.php
+msgid "Company Name"
+msgstr "اسم الشركة"
+
+#: templates/Companies/index.php
+msgid "e.g. Acme Corporation"
+msgstr "مثال: شركة أكمي"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+msgid "Category"
+msgstr "التصنيف"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "Select Category"
+msgstr "اختر التصنيف"
+
+#: templates/Companies/index.php
+msgid "Short Tagline / Summary"
+msgstr "شعار قصير / ملخص"
+
+#: templates/Companies/index.php
+msgid "e.g. Pioneering digital transformation & corporate IT solutions"
+msgstr "مثال: روّاد التحول الرقمي وحلول تقنية المعلومات للشركات"
+
+#: templates/Companies/index.php
+#: templates/Companies/view.php
+#: templates/Users/dashboard.php
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: templates/Companies/index.php
+msgid "Mobile / WhatsApp"
+msgstr "الجوال / واتساب"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "Country"
+msgstr "الدولة"
+
+#: templates/Companies/index.php
+msgid "e.g. United States"
+msgstr "مثال: الولايات المتحدة"
+
+#: templates/Companies/index.php
+msgid "e.g. New York"
+msgstr "مثال: نيويورك"
+
+#: templates/Companies/index.php
+msgid "Business Card Template"
+msgstr "قالب بطاقة الأعمال"
+
+#: templates/Companies/index.php
+#: templates/Users/dashboard.php
+msgid "Default Template"
+msgstr "القالب الافتراضي"
+
+#: templates/Companies/index.php
+msgid "Full Address"
+msgstr "العنوان الكامل"
+
+#: templates/Companies/index.php
+msgid "e.g. 500 5th Ave, Suite 1200, New York, NY"
+msgstr "مثال: 500 الجادة الخامسة، جناح 1200، نيويورك"
+
+#: templates/Companies/index.php
+#: templates/Companies/view.php
+msgid "About Company"
+msgstr "عن الشركة"
+
+#: templates/Companies/index.php
+msgid "Describe your enterprise, services, and core specialties..."
+msgstr "صف شركتك وخدماتك وتخصصاتك الأساسية..."
+
+#: templates/Companies/index.php
+msgid "Save Business"
+msgstr "حفظ النشاط التجاري"
+
+#------------------------------------------------------------
+# templates/Companies/view.php
+#------------------------------------------------------------
+
+#: templates/Companies/view.php
+msgid "Verified Provider"
+msgstr "مزود خدمة موثّق"
+
+#: templates/Companies/view.php
+msgid "All Companies"
+msgstr "كل الشركات"
+
+#: templates/Companies/view.php
+msgid "is an established enterprise offering specialized services. Connect via the smart business card channels below to schedule consultations, review portfolios, or inquire directly."
+msgstr "شركة راسخة تقدم خدمات متخصصة. تواصل عبر قنوات بطاقة الأعمال الذكية أدناه لحجز الاستشارات أو الاطلاع على الأعمال أو الاستفسار مباشرة."
+
+#: templates/Companies/view.php
+#: templates/Pages/home.php
+msgid "Digital Business Card"
+msgstr "بطاقة أعمال رقمية"
+
+#: templates/Companies/view.php
+msgid "Interactive contactless profile powered by B2BMates NFC identity technology."
+msgstr "ملف تعريفي تفاعلي بلا تلامس مدعوم بتقنية الهوية NFC من B2BMates."
+
+#: templates/Companies/view.php
+msgid "Get Similar Card For Your Business"
+msgstr "احصل على بطاقة مماثلة لنشاطك التجاري"
+
+#: templates/Companies/view.php
+msgid "Contact Details"
+msgstr "بيانات الاتصال"
+
+#: templates/Companies/view.php
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#: templates/Companies/view.php
+#: templates/Users/dashboard.php
+msgid "Phone"
+msgstr "الهاتف"
+
+#: templates/Companies/view.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "Address"
+msgstr "العنوان"
+
+#: templates/Companies/view.php
+msgid "Chat on WhatsApp"
+msgstr "تحدث عبر واتساب"
+
+#: templates/Companies/view.php
+#: templates/Workers/view.php
+msgid "Back to Directory"
+msgstr "العودة إلى الدليل"
+
+#------------------------------------------------------------
+# templates/Configs/index.php
+#------------------------------------------------------------
+
+#: templates/Configs/index.php
+msgid "Add Config"
+msgstr "إضافة إعداد"
+
+#: templates/Configs/index.php
+msgid "Search configs by key or value..."
+msgstr "ابحث في الإعدادات بالمفتاح أو القيمة..."
+
+#: templates/Configs/index.php
+msgid "Select & Add to Schedules"
+msgstr "اختر وأضف إلى الجداول"
+
+#: templates/Configs/index.php
+msgid "Select Article Source to View RSS"
+msgstr "اختر مصدر المقالات لعرض خلاصة RSS"
+
+#: templates/Configs/index.php
+msgid "Select a source..."
+msgstr "اختر مصدرًا..."
+
+#: templates/Configs/index.php
+msgid "Link"
+msgstr "الرابط"
+
+#: templates/Configs/index.php
+msgid "View Original"
+msgstr "عرض الأصل"
+
+#: templates/Configs/index.php
+msgid "No articles found in this RSS"
+msgstr "لا توجد مقالات في خلاصة RSS هذه"
+
+#: templates/Configs/index.php
+msgid "Key"
+msgstr "المفتاح"
+
+#: templates/Configs/index.php
+msgid "Value"
+msgstr "القيمة"
+
+#: templates/Configs/index.php
+msgid "Edit Config"
+msgstr "تعديل الإعداد"
+
+#: templates/Configs/index.php
+msgid "Add New Config"
+msgstr "إضافة إعداد جديد"
+
+#: templates/Configs/index.php
+msgid "Config Key"
+msgstr "مفتاح الإعداد"
+
+#: templates/Configs/index.php
+msgid "Config Value"
+msgstr "قيمة الإعداد"
+
+#: templates/Configs/index.php
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#------------------------------------------------------------
+# templates/Error/error400.php
+#------------------------------------------------------------
+
+#: templates/Error/error400.php
+#: templates/Error/error500.php
+msgid "Error"
+msgstr "خطأ"
+
+#: templates/Error/error400.php
+msgid "The requested address {0} was not found on this server."
+msgstr "العنوان المطلوب {0} غير موجود على هذا الخادم."
+
+#------------------------------------------------------------
+# templates/Error/error500.php
+#------------------------------------------------------------
+
+#: templates/Error/error500.php
+msgid "An Internal Error Has Occurred."
+msgstr "حدث خطأ داخلي."
+
+#------------------------------------------------------------
+# templates/Pages/home.php
+#------------------------------------------------------------
+
+#: templates/Pages/home.php
+msgid "Quick search by category :"
+msgstr "بحث سريع حسب التصنيف:"
+
+#: templates/Pages/home.php
+msgid "Smart Digital Identity"
+msgstr "هوية رقمية ذكية"
+
+#: templates/Pages/home.php
+msgid "Featured Business Cards & Templates"
+msgstr "بطاقات أعمال وقوالب مميزة"
+
+#: templates/Pages/home.php
+msgid "Elevate your networking presence with contactless NFC-enabled business cards and custom interactive profiles built for professionals."
+msgstr "ارتقِ بحضورك المهني عبر بطاقات أعمال بلا تلامس تدعم NFC وملفات تعريفية تفاعلية مخصصة للمحترفين."
+
+#: templates/Pages/home.php
+msgid "Interactive & NFC Ready"
+msgstr "تفاعلية وجاهزة لتقنية NFC"
+
+#: templates/Pages/home.php
+msgid "Verified Design"
+msgstr "تصميم موثّق"
+
+#: templates/Pages/home.php
+msgid "Free / Pro"
+msgstr "مجاني / احترافي"
+
+#: templates/Pages/home.php
+msgid "B2BMates Studio"
+msgstr "استوديو B2BMates"
+
+#: templates/Pages/home.php
+msgid "Use Template"
+msgstr "استخدم القالب"
+
+#: templates/Pages/home.php
+msgid "Take your Business Card"
+msgstr "احصل على بطاقة أعمالك"
+
+#: templates/Pages/home.php
+msgid "Submit your enterprise profile and gain immediate access to an exclusive business clientele."
+msgstr "أضف ملف شركتك واحصل فورًا على فرصة الوصول إلى نخبة من عملاء الأعمال."
+
+#------------------------------------------------------------
+# templates/Tmplts/card.php
+#------------------------------------------------------------
+
+#: templates/Tmplts/card.php
+#: templates/Users/dashboard.php
+msgid "Card link copied"
+msgstr "تم نسخ رابط البطاقة"
+
+#: templates/Tmplts/card.php
+#: templates/Users/dashboard.php
+msgid "Could not create the image, please try again"
+msgstr "تعذر إنشاء الصورة، يرجى المحاولة مرة أخرى"
+
+#: templates/Tmplts/card.php
+#: templates/Users/dashboard.php
+msgid "Save contact"
+msgstr "حفظ جهة الاتصال"
+
+#: templates/Tmplts/card.php
+#: templates/Users/dashboard.php
+msgid "Share"
+msgstr "مشاركة"
+
+#: templates/Tmplts/card.php
+#: templates/Users/dashboard.php
+msgid "Save as image"
+msgstr "حفظ كصورة"
+
+#: templates/Tmplts/card.php
+msgid "Edit my card"
+msgstr "تعديل بطاقتي"
+
+#: templates/Tmplts/card.php
+msgid "Get your card"
+msgstr "احصل على بطاقتك"
+
+#: templates/Tmplts/card.php
+msgid "Created by"
+msgstr "صُنع بواسطة"
+
+#------------------------------------------------------------
+# templates/Tmplts/index.php
+#------------------------------------------------------------
+
+#: templates/Tmplts/index.php
+msgid "Your Job Title"
+msgstr "مسماك الوظيفي"
+
+#: templates/Tmplts/index.php
+msgid "Your Company"
+msgstr "شركتك"
+
+#: templates/Tmplts/index.php
+#: templates/Users/dashboard.php
+msgid "City, Country"
+msgstr "المدينة، الدولة"
+
+#: templates/Tmplts/index.php
+msgid "Your tagline goes here"
+msgstr "شعارك النصي يظهر هنا"
+
+#: templates/Tmplts/index.php
+#: templates/Users/dashboard.php
+msgid "Could not load this template, please try again"
+msgstr "تعذر تحميل هذا القالب، يرجى المحاولة مرة أخرى"
+
+#: templates/Tmplts/index.php
+msgid "Digital Business Cards"
+msgstr "بطاقات الأعمال الرقمية"
+
+#: templates/Tmplts/index.php
+msgid "Pick a template, get your business card"
+msgstr "اختر قالبًا واحصل على بطاقة أعمالك"
+
+#: templates/Tmplts/index.php
+msgid "Choose a design made for your line of work, add your details and logo, and share it with a link or a QR code."
+msgstr "اختر تصميمًا يناسب مجال عملك، أضف بياناتك وشعارك، وشاركه عبر رابط أو رمز QR."
+
+#: templates/Tmplts/index.php
+msgid "Edit My Card"
+msgstr "تعديل بطاقتي"
+
+#: templates/Tmplts/index.php
+msgid "Create Free Account"
+msgstr "أنشئ حسابًا مجانيًا"
+
+#: templates/Tmplts/index.php
+msgid "Search templates"
+msgstr "ابحث في القوالب"
+
+#: templates/Tmplts/index.php
+#: templates/element/admin_search.php
+msgid "Search"
+msgstr "بحث"
+
+#: templates/Tmplts/index.php
+msgid "{0} template"
+msgid_plural "{0} templates"
+msgstr[0] "لا توجد قوالب"
+msgstr[1] "قالب واحد"
+msgstr[2] "قالبان"
+msgstr[3] "{0} قوالب"
+msgstr[4] "{0} قالبًا"
+msgstr[5] "{0} قالب"
+
+#: templates/Tmplts/index.php
+msgid "Template categories"
+msgstr "تصنيفات القوالب"
+
+#: templates/Tmplts/index.php
+msgid "No templates match"
+msgstr "لا توجد قوالب مطابقة"
+
+#: templates/Tmplts/index.php
+msgid "Try another search or category."
+msgstr "جرّب بحثًا آخر أو تصنيفًا آخر."
+
+#: templates/Tmplts/index.php
+msgid "Show all templates"
+msgstr "عرض كل القوالب"
+
+#: templates/Tmplts/index.php
+msgid "Preview {0}"
+msgstr "معاينة {0}"
+
+#: templates/Tmplts/index.php
+msgid "Preview"
+msgstr "معاينة"
+
+#: templates/Tmplts/index.php
+msgid "Your template"
+msgstr "قالبك"
+
+#: templates/Tmplts/index.php
+#: templates/layout/default.php
+msgid "General"
+msgstr "عام"
+
+#: templates/Tmplts/index.php
+msgid "Edit card"
+msgstr "تعديل البطاقة"
+
+#: templates/Tmplts/index.php
+msgid "Use template"
+msgstr "استخدم القالب"
+
+#: templates/Tmplts/index.php
+msgid "Template preview"
+msgstr "معاينة القالب"
+
+#: templates/Tmplts/index.php
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+msgid "Close"
+msgstr "إغلاق"
+
+#: templates/Tmplts/index.php
+msgid "Shown with your saved details."
+msgstr "معروض ببياناتك المحفوظة."
+
+#: templates/Tmplts/index.php
+msgid "Shown with sample details. Yours go in after you sign up."
+msgstr "معروض ببيانات تجريبية. ستظهر بياناتك بعد إنشاء حسابك."
+
+#: templates/Tmplts/index.php
+msgid "Use this template"
+msgstr "استخدم هذا القالب"
+
+#------------------------------------------------------------
+# templates/Users/dashboard.php
+#------------------------------------------------------------
+
+#: templates/Users/dashboard.php
+msgid "Could not copy the link"
+msgstr "تعذر نسخ الرابط"
+
+#: templates/Users/dashboard.php
+msgid "User"
+msgstr "مستخدم"
+
+#: templates/Users/dashboard.php
+msgid "View My Public Card"
+msgstr "عرض بطاقتي العامة"
+
+#: templates/Users/dashboard.php
+msgid "Create My Business Card"
+msgstr "أنشئ بطاقة أعمالي"
+
+#: templates/Users/dashboard.php
+msgid "My Published Articles"
+msgstr "مقالاتي المنشورة"
+
+#: templates/Users/dashboard.php
+msgid "Linked Business Profile"
+msgstr "ملف النشاط التجاري المرتبط"
+
+#: templates/Users/dashboard.php
+msgid "Connected Contacts"
+msgstr "جهات الاتصال المرتبطة"
+
+#: templates/Users/dashboard.php
+msgid "Verified Talents Directory"
+msgstr "دليل الكفاءات الموثّقة"
+
+#: templates/Users/dashboard.php
+msgid "My Business Card"
+msgstr "بطاقة أعمالي"
+
+#: templates/Users/dashboard.php
+msgid "My Profile & Info"
+msgstr "ملفي الشخصي وبياناتي"
+
+#: templates/Users/dashboard.php
+msgid "Company & vCard"
+msgstr "الشركة وبطاقة vCard"
+
+#: templates/Users/dashboard.php
+msgid "My Articles"
+msgstr "مقالاتي"
+
+#: templates/Users/dashboard.php
+msgid "My Contacts"
+msgstr "جهات اتصالي"
+
+#: templates/Users/dashboard.php
+msgid "My Digital Business Card"
+msgstr "بطاقة أعمالي الرقمية"
+
+#: templates/Users/dashboard.php
+msgid "Live"
+msgstr "منشورة"
+
+#: templates/Users/dashboard.php
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#: templates/Users/dashboard.php
+msgid "Not published yet"
+msgstr "لم تُنشر بعد"
+
+#: templates/Users/dashboard.php
+msgid "Template"
+msgstr "القالب"
+
+#: templates/Users/dashboard.php
+msgid "No template selected"
+msgstr "لم يتم اختيار قالب"
+
+#: templates/Users/dashboard.php
+msgid "Change"
+msgstr "تغيير"
+
+#: templates/Users/dashboard.php
+msgid "All categories"
+msgstr "كل التصنيفات"
+
+#: templates/Users/dashboard.php
+msgid "Browse the full gallery"
+msgstr "تصفح المعرض كاملًا"
+
+#: templates/Users/dashboard.php
+msgid "Name on card"
+msgstr "الاسم على البطاقة"
+
+#: templates/Users/dashboard.php
+msgid "Job title"
+msgstr "المسمى الوظيفي"
+
+#: templates/Users/dashboard.php
+msgid "e.g. Sales Manager"
+msgstr "مثال: مدير مبيعات"
+
+#: templates/Users/dashboard.php
+msgid "Company / Brand Name"
+msgstr "اسم الشركة / العلامة التجارية"
+
+#: templates/Users/dashboard.php
+msgid "Website"
+msgstr "الموقع الإلكتروني"
+
+#: templates/Users/dashboard.php
+msgid "Tagline"
+msgstr "الشعار النصي"
+
+#: templates/Users/dashboard.php
+msgid "A short line about what you do"
+msgstr "سطر قصير عمّا تقدمه"
+
+#: templates/Users/dashboard.php
+msgid "Logo"
+msgstr "الشعار"
+
+#: templates/Users/dashboard.php
+msgid "Replace logo"
+msgstr "استبدال الشعار"
+
+#: templates/Users/dashboard.php
+msgid "Upload logo"
+msgstr "رفع الشعار"
+
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+#: templates/layout/default.php
+msgid "Remove"
+msgstr "إزالة"
+
+#: templates/Users/dashboard.php
+msgid "PNG, JPG or WebP, up to 2 MB. Without a logo the card shows your initials."
+msgstr "PNG أو JPG أو WebP بحجم لا يتجاوز 2 ميغابايت. بدون شعار تعرض البطاقة الأحرف الأولى من اسمك."
+
+#: templates/Users/dashboard.php
+msgid "Empty fields are left off the card. Everything you save here is visible to anyone who opens your card link or scans its QR code."
+msgstr "الحقول الفارغة لا تظهر على البطاقة. كل ما تحفظه هنا يراه أي شخص يفتح رابط بطاقتك أو يمسح رمز QR الخاص بها."
+
+#: templates/Users/dashboard.php
+msgid "Save & Publish Card"
+msgstr "حفظ ونشر البطاقة"
+
+#: templates/Users/dashboard.php
+msgid "Live preview"
+msgstr "معاينة مباشرة"
+
+#: templates/Users/dashboard.php
+msgid "Public card link"
+msgstr "رابط البطاقة العام"
+
+#: templates/Users/dashboard.php
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+#: templates/Users/dashboard.php
+msgid "Open public card"
+msgstr "فتح البطاقة العامة"
+
+#: templates/Users/dashboard.php
+msgid "The public card still shows your last saved version."
+msgstr "ما زالت البطاقة العامة تعرض آخر نسخة محفوظة."
+
+#: templates/Users/dashboard.php
+msgid "Save the card to get its public link. The QR code on the card opens that link."
+msgstr "احفظ البطاقة للحصول على رابطها العام. رمز QR الموجود على البطاقة يفتح هذا الرابط."
+
+#: templates/Users/dashboard.php
+msgid "Edit Personal & Contact Profile"
+msgstr "تعديل الملف الشخصي وبيانات الاتصال"
+
+#: templates/Users/dashboard.php
+msgid "Update your public presence, vCard links, and contact channels"
+msgstr "حدّث ظهورك العام وروابط بطاقة vCard وقنوات الاتصال"
+
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+#: templates/element/header.php
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+#: templates/Users/dashboard.php
+#: templates/Workers/index.php
+#: templates/element/header.php
+msgid "Email Address"
+msgstr "البريد الإلكتروني"
+
+#: templates/Users/dashboard.php
+msgid "Job Title / Profession"
+msgstr "المسمى الوظيفي / المهنة"
+
+#: templates/Users/dashboard.php
+msgid "e.g. Senior Business Consultant"
+msgstr "مثال: مستشار أعمال أول"
+
+#: templates/Users/dashboard.php
+msgid "Mobile Number"
+msgstr "رقم الجوال"
+
+#: templates/Users/dashboard.php
+msgid "Office / Phone"
+msgstr "المكتب / الهاتف"
+
+#: templates/Users/dashboard.php
+msgid "Street, Office No."
+msgstr "الشارع، رقم المكتب"
+
+#: templates/Users/dashboard.php
+msgid "Short Bio / Tagline"
+msgstr "نبذة قصيرة / شعار نصي"
+
+#: templates/Users/dashboard.php
+msgid "A concise one-line presentation"
+msgstr "تعريف موجز في سطر واحد"
+
+#: templates/Users/dashboard.php
+msgid "About & Detailed Description"
+msgstr "نبذة ووصف تفصيلي"
+
+#: templates/Users/dashboard.php
+msgid "Describe your expertise, background, and services..."
+msgstr "صف خبراتك وخلفيتك وخدماتك..."
+
+#: templates/Users/dashboard.php
+msgid "WhatsApp Pre-filled Message"
+msgstr "رسالة واتساب الجاهزة"
+
+#: templates/Users/dashboard.php
+msgid "Hello, I would like to inquire about..."
+msgstr "مرحبًا، أود الاستفسار عن..."
+
+#: templates/Users/dashboard.php
+msgid "Change Password (leave blank to keep current)"
+msgstr "تغيير كلمة المرور (اتركه فارغًا للإبقاء على الحالية)"
+
+#: templates/Users/dashboard.php
+msgid "Save Profile Changes"
+msgstr "حفظ تغييرات الملف الشخصي"
+
+#: templates/Users/dashboard.php
+msgid "Company Profile & Business vCard"
+msgstr "ملف الشركة وبطاقة vCard للأعمال"
+
+#: templates/Users/dashboard.php
+msgid "View Live Card"
+msgstr "عرض البطاقة المنشورة"
+
+#: templates/Users/dashboard.php
+msgid "Business Category"
+msgstr "تصنيف النشاط التجاري"
+
+#: templates/Users/dashboard.php
+msgid "vCard Theme Template"
+msgstr "قالب مظهر بطاقة vCard"
+
+#: templates/Users/dashboard.php
+msgid "Company Official Email"
+msgstr "البريد الإلكتروني الرسمي للشركة"
+
+#: templates/Users/dashboard.php
+msgid "Primary Mobile"
+msgstr "الجوال الأساسي"
+
+#: templates/Users/dashboard.php
+msgid "Landline / Office Phone"
+msgstr "الهاتف الثابت / هاتف المكتب"
+
+#: templates/Users/dashboard.php
+msgid "Physical Office Address"
+msgstr "عنوان المكتب"
+
+#: templates/Users/dashboard.php
+msgid "Company Tagline / Headline"
+msgstr "شعار الشركة النصي / العنوان الرئيسي"
+
+#: templates/Users/dashboard.php
+msgid "Brief tagline highlighting your value proposition"
+msgstr "شعار نصي موجز يبرز القيمة التي تقدمها"
+
+#: templates/Users/dashboard.php
+msgid "About The Company"
+msgstr "عن الشركة"
+
+#: templates/Users/dashboard.php
+msgid "Detailed company profile, history, core competencies and products..."
+msgstr "نبذة تفصيلية عن الشركة وتاريخها وكفاءاتها الأساسية ومنتجاتها..."
+
+#: templates/Users/dashboard.php
+msgid "Website URL"
+msgstr "رابط الموقع الإلكتروني"
+
+#: templates/Users/dashboard.php
+msgid "LinkedIn URL"
+msgstr "رابط لينكد إن"
+
+#: templates/Users/dashboard.php
+msgid "Facebook / Social Page"
+msgstr "فيسبوك / صفحة التواصل الاجتماعي"
+
+#: templates/Users/dashboard.php
+msgid "Save Business Profile"
+msgstr "حفظ ملف النشاط التجاري"
+
+#: templates/Users/dashboard.php
+msgid "My Articles & Publications"
+msgstr "مقالاتي ومنشوراتي"
+
+#: templates/Users/dashboard.php
+msgid "Write New Article"
+msgstr "اكتب مقالًا جديدًا"
+
+#: templates/Users/dashboard.php
+msgid "No articles published yet"
+msgstr "لا توجد مقالات منشورة بعد"
+
+#: templates/Users/dashboard.php
+msgid "Publish articles and insights to demonstrate authority and attract B2B partners."
+msgstr "انشر مقالات ورؤى تبرز خبرتك وتجذب شركاء الأعمال."
+
+#: templates/Users/dashboard.php
+msgid "Create First Article"
+msgstr "أنشئ أول مقال"
+
+#: templates/Users/dashboard.php
+msgid "Published"
+msgstr "منشور"
+
+#: templates/Users/dashboard.php
+msgid "Draft"
+msgstr "مسودة"
+
+#: templates/Users/dashboard.php
+msgid "View Public"
+msgstr "عرض الصفحة العامة"
+
+#: templates/Users/dashboard.php
+msgid "My Saved Contacts & Network"
+msgstr "جهات اتصالي المحفوظة وشبكتي"
+
+#: templates/Users/dashboard.php
+msgid "Add Contact"
+msgstr "إضافة جهة اتصال"
+
+#: templates/Users/dashboard.php
+msgid "No contacts saved yet"
+msgstr "لا توجد جهات اتصال محفوظة بعد"
+
+#: templates/Users/dashboard.php
+msgid "Save key business contacts, client leads, and team directory cards here."
+msgstr "احفظ هنا أهم جهات اتصال الأعمال والعملاء المحتملين وبطاقات أعضاء الفريق."
+
+#: templates/Users/dashboard.php
+msgid "Add Contact Card"
+msgstr "إضافة بطاقة جهة اتصال"
+
+#: templates/Users/dashboard.php
+msgid "Contact Name"
+msgstr "اسم جهة الاتصال"
+
+#: templates/Users/dashboard.php
+msgid "Mobile / Phone"
+msgstr "الجوال / الهاتف"
+
+#: templates/Users/dashboard.php
+msgid "Country / Language"
+msgstr "الدولة / اللغة"
+
+#: templates/Users/dashboard.php
+msgid "New Article"
+msgstr "مقال جديد"
+
+#: templates/Users/dashboard.php
+msgid "Enter descriptive title"
+msgstr "أدخل عنوانًا وصفيًا"
+
+#: templates/Users/dashboard.php
+msgid "Draft / Hidden"
+msgstr "مسودة / مخفي"
+
+#: templates/Users/dashboard.php
+msgid "Cover Image (URL or upload base64)"
+msgstr "صورة الغلاف (رابط أو رفع base64)"
+
+#: templates/Users/dashboard.php
+msgid "Image path or data URL"
+msgstr "مسار الصورة أو رابط البيانات (data URL)"
+
+#: templates/Users/dashboard.php
+msgid "Article Content"
+msgstr "محتوى المقال"
+
+#: templates/Users/dashboard.php
+msgid "Write your article content here..."
+msgstr "اكتب محتوى مقالك هنا..."
+
+#: templates/Users/dashboard.php
+msgid "New Contact"
+msgstr "جهة اتصال جديدة"
+
+#: templates/Users/dashboard.php
+msgid "Edit Contact"
+msgstr "تعديل جهة الاتصال"
+
+#: templates/Users/dashboard.php
+msgid "Contact Full Name"
+msgstr "الاسم الكامل لجهة الاتصال"
+
+#: templates/Users/dashboard.php
+msgid "Mobile"
+msgstr "الجوال"
+
+#: templates/Users/dashboard.php
+msgid "Save Contact"
+msgstr "حفظ جهة الاتصال"
+
+#------------------------------------------------------------
+# templates/Workers/index.php
+#------------------------------------------------------------
+
+#: templates/Workers/index.php
+msgid "Verified Talents & Workers Directory"
+msgstr "دليل الكفاءات والمواهب الموثّقة"
+
+#: templates/Workers/index.php
+msgid "Find Verified Workers & Professional CVs"
+msgstr "اعثر على كفاءات موثّقة وسير ذاتية احترافية"
+
+#: templates/Workers/index.php
+msgid "Explore accredited workers, specialized experts, and verified talent profiles with comprehensive, structured CVs."
+msgstr "استكشف كفاءات معتمدة وخبراء متخصصين وملفات مواهب موثّقة بسير ذاتية شاملة ومنظمة."
+
+#: templates/Workers/index.php
+msgid "REGISTER TALENT / CV"
+msgstr "سجّل كفاءة / سيرة ذاتية"
+
+#: templates/Workers/index.php
+msgid "Search worker name, skills, title..."
+msgstr "ابحث بالاسم أو المهارات أو المسمى الوظيفي..."
+
+#: templates/Workers/index.php
+msgid "City or Country..."
+msgstr "المدينة أو الدولة..."
+
+#: templates/Workers/index.php
+msgid "Talent Profiles"
+msgstr "ملفات الكفاءات"
+
+#: templates/Workers/index.php
+msgid "Explore registered professionals and verified resumes."
+msgstr "استكشف المحترفين المسجلين والسير الذاتية الموثّقة."
+
+#: templates/Workers/index.php
+msgid "General Talent"
+msgstr "كفاءة عامة"
+
+#: templates/Workers/index.php
+msgid "Verified talent profile with comprehensive resume, skillset, and portfolio highlights."
+msgstr "ملف كفاءة موثّق يتضمن سيرة ذاتية شاملة ومهارات وأبرز الأعمال."
+
+#: templates/Workers/index.php
+msgid "Available"
+msgstr "متاح"
+
+#: templates/Workers/index.php
+#: templates/layout/default.php
+msgid "Edit Profile"
+msgstr "تعديل الملف"
+
+#: templates/Workers/index.php
+msgid "Quick View"
+msgstr "عرض سريع"
+
+#: templates/Workers/index.php
+msgid "Full Profile"
+msgstr "الملف الكامل"
+
+#: templates/Workers/index.php
+msgid "No talents found"
+msgstr "لا توجد كفاءات"
+
+#: templates/Workers/index.php
+msgid "Try broadening your search or adjusting filters."
+msgstr "جرّب توسيع بحثك أو تعديل عوامل التصفية."
+
+#: templates/Workers/index.php
+msgid "Register / Edit Talent Profile"
+msgstr "تسجيل / تعديل ملف الكفاءة"
+
+#: templates/Workers/index.php
+msgid "Basic Details"
+msgstr "البيانات الأساسية"
+
+#: templates/Workers/index.php
+msgid "CV Details"
+msgstr "بيانات السيرة الذاتية"
+
+#: templates/Workers/index.php
+msgid "e.g. John Doe"
+msgstr "مثال: أحمد محمد"
+
+#: templates/Workers/index.php
+msgid "Category / Specialization"
+msgstr "التصنيف / التخصص"
+
+#: templates/Workers/index.php
+msgid "worker@company.com"
+msgstr "worker@company.com"
+
+#: templates/Workers/index.php
+msgid "Mobile Phone"
+msgstr "رقم الجوال"
+
+#: templates/Workers/index.php
+msgid "+90 555 123 4567"
+msgstr "+90 555 123 4567"
+
+#: templates/Workers/index.php
+msgid "e.g. Turkey"
+msgstr "مثال: تركيا"
+
+#: templates/Workers/index.php
+msgid "e.g. Istanbul"
+msgstr "مثال: إسطنبول"
+
+#: templates/Workers/index.php
+msgid "Headline / Short Bio"
+msgstr "العنوان الرئيسي / نبذة قصيرة"
+
+#: templates/Workers/index.php
+msgid "e.g. Full-Stack Software Architect with 8+ years building high-load systems..."
+msgstr "مثال: مهندس برمجيات متكامل بخبرة تزيد على 8 سنوات في بناء الأنظمة عالية الحمل..."
+
+#: templates/Workers/index.php
+msgid "Worker Photo"
+msgstr "الصورة الشخصية"
+
+#: templates/Workers/index.php
+msgid "Upload Photo"
+msgstr "رفع صورة"
+
+#: templates/Workers/index.php
+msgid "Card Template"
+msgstr "قالب البطاقة"
+
+#: templates/Workers/index.php
+msgid "Selected"
+msgstr "محدد"
+
+#: templates/Workers/index.php
+msgid "Residential or office address"
+msgstr "عنوان السكن أو المكتب"
+
+#: templates/Workers/index.php
+msgid "Build your modular CV sections below. Click the Add button under each section to add multiple entries."
+msgstr "أنشئ أقسام سيرتك الذاتية أدناه. انقر على زر الإضافة أسفل كل قسم لإضافة أكثر من إدخال."
+
+#: templates/Workers/index.php
+msgid "1. Personal Summary"
+msgstr "1. الملخص الشخصي"
+
+#: templates/Workers/index.php
+msgid "Brief overview of your experience, value proposition, and career focus..."
+msgstr "نظرة موجزة على خبرتك والقيمة التي تقدمها وتوجهك المهني..."
+
+#: templates/Workers/index.php
+msgid "2. Skills"
+msgstr "2. المهارات"
+
+#: templates/Workers/index.php
+msgid "Add Skill"
+msgstr "إضافة مهارة"
+
+#: templates/Workers/index.php
+msgid "3. Work Experience"
+msgstr "3. الخبرة العملية"
+
+#: templates/Workers/index.php
+msgid "Add Experience"
+msgstr "إضافة خبرة"
+
+#: templates/Workers/index.php
+msgid "4. Education"
+msgstr "4. التعليم"
+
+#: templates/Workers/index.php
+msgid "Add Education"
+msgstr "إضافة مؤهل تعليمي"
+
+#: templates/Workers/index.php
+msgid "5. Certifications"
+msgstr "5. الشهادات"
+
+#: templates/Workers/index.php
+msgid "Add Certification"
+msgstr "إضافة شهادة"
+
+#: templates/Workers/index.php
+msgid "6. Languages"
+msgstr "6. اللغات"
+
+#: templates/Workers/index.php
+msgid "Add Language"
+msgstr "إضافة لغة"
+
+#: templates/Workers/index.php
+msgid "7. Projects"
+msgstr "7. المشاريع"
+
+#: templates/Workers/index.php
+msgid "Notable projects, portfolio links, or key case studies..."
+msgstr "مشاريع بارزة أو روابط معرض الأعمال أو أهم دراسات الحالة..."
+
+#: templates/Workers/index.php
+msgid "Save Talent Profile"
+msgstr "حفظ ملف الكفاءة"
+
+#: templates/Workers/index.php
+msgid "Worker Profile & CV"
+msgstr "ملف الكفاءة والسيرة الذاتية"
+
+#------------------------------------------------------------
+# templates/Workers/view.php
+#------------------------------------------------------------
+
+#: templates/Workers/view.php
+msgid "Professional Talent"
+msgstr "كفاءة محترفة"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Curriculum Vitae (CV)"
+msgstr "السيرة الذاتية (CV)"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Personal Summary"
+msgstr "الملخص الشخصي"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Skills"
+msgstr "المهارات"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Languages"
+msgstr "اللغات"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Work Experience"
+msgstr "الخبرة العملية"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Skills Used"
+msgstr "المهارات المستخدمة"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Education"
+msgstr "التعليم"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Certifications"
+msgstr "الشهادات"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "View Credential"
+msgstr "عرض الشهادة"
+
+#: templates/Workers/view.php
+#: templates/layout/default.php
+msgid "Projects"
+msgstr "المشاريع"
+
+#------------------------------------------------------------
+# templates/element/admin_paginator.php
+#------------------------------------------------------------
+
+#: templates/element/admin_paginator.php
+msgid "records"
+msgstr "سجل"
+
+#: templates/element/admin_paginator.php
+msgid "Page"
+msgstr "صفحة"
+
+#------------------------------------------------------------
+# templates/element/admin_search.php
+#------------------------------------------------------------
+
+#: templates/element/admin_search.php
+msgid "Search..."
+msgstr "بحث..."
+
+#: templates/element/admin_search.php
+msgid "Select"
+msgstr "اختر"
+
+#------------------------------------------------------------
+# templates/element/header.php
+#------------------------------------------------------------
+
+#: templates/element/header.php
+msgid "Home"
+msgstr "الرئيسية"
+
+#: templates/element/header.php
+msgid "Companies"
+msgstr "الشركات"
+
+#: templates/element/header.php
+msgid "Categories"
+msgstr "التصنيفات"
+
+#: templates/element/header.php
+msgid "Talents"
+msgstr "الكفاءات"
+
+#: templates/element/header.php
+msgid "Contact"
+msgstr "اتصل بنا"
+
+#: templates/element/header.php
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+#: templates/element/header.php
+msgid "Account"
+msgstr "الحساب"
+
+#: templates/element/header.php
+msgid "My Dashboard"
+msgstr "لوحة تحكمي"
+
+#: templates/element/header.php
+msgid "Admin Panel"
+msgstr "لوحة الإدارة"
+
+#: templates/element/header.php
+msgid "Sign Out"
+msgstr "تسجيل الخروج"
+
+#: templates/element/header.php
+msgid "Sign In"
+msgstr "تسجيل الدخول"
+
+#: templates/element/header.php
+msgid "Login"
+msgstr "دخول"
+
+#: templates/element/header.php
+msgid "Register"
+msgstr "تسجيل"
+
+#: templates/element/header.php
+msgid "Welcome Back"
+msgstr "مرحبًا بعودتك"
+
+#: templates/element/header.php
+msgid "Sign in to your account to continue"
+msgstr "سجّل الدخول إلى حسابك للمتابعة"
+
+#: templates/element/header.php
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: templates/element/header.php
+msgid "Don't have an account?"
+msgstr "ليس لديك حساب؟"
+
+#: templates/element/header.php
+msgid "Create Account"
+msgstr "إنشاء حساب"
+
+#: templates/element/header.php
+msgid "Start your digital card journey today"
+msgstr "ابدأ رحلتك مع البطاقة الرقمية اليوم"
+
+#: templates/element/header.php
+msgid "Your full name"
+msgstr "اسمك الكامل"
+
+#: templates/element/header.php
+msgid "Already have an account?"
+msgstr "لديك حساب بالفعل؟"
+
+#------------------------------------------------------------
+# templates/layout/default.php
+#------------------------------------------------------------
+
+#: templates/layout/default.php
+msgid "save-fail"
+msgstr "فشل الحفظ"
+
+#: templates/layout/default.php
+msgid "Loading workers..."
+msgstr "جارٍ تحميل الكفاءات..."
+
+#: templates/layout/default.php
+msgid "Showing"
+msgstr "عرض"
+
+#: templates/layout/default.php
+msgid "talents"
+msgstr "كفاءة"
+
+#: templates/layout/default.php
+msgid "Failed to load records"
+msgstr "فشل تحميل السجلات"
+
+#: templates/layout/default.php
+msgid "Error connecting to server"
+msgstr "خطأ في الاتصال بالخادم"
+
+#: templates/layout/default.php
+msgid "No workers found"
+msgstr "لا توجد كفاءات"
+
+#: templates/layout/default.php
+msgid "Try clearing or broadening your search filters, or register a new talent profile."
+msgstr "جرّب مسح عوامل التصفية أو توسيع البحث، أو سجّل ملف كفاءة جديدًا."
+
+#: templates/layout/default.php
+msgid "CV sections"
+msgstr "أقسام السيرة الذاتية"
+
+#: templates/layout/default.php
+msgid "Talent Specialist"
+msgstr "كفاءة متخصصة"
+
+#: templates/layout/default.php
+msgid "View CV"
+msgstr "عرض السيرة الذاتية"
+
+#: templates/layout/default.php
+msgid "Select Strength"
+msgstr "اختر مستوى الإتقان"
+
+#: templates/layout/default.php
+msgid "Skill Name"
+msgstr "اسم المهارة"
+
+#: templates/layout/default.php
+msgid "e.g. PHP / CakePHP"
+msgstr "مثال: PHP / CakePHP"
+
+#: templates/layout/default.php
+msgid "Strength (1-10)"
+msgstr "مستوى الإتقان (1-10)"
+
+#: templates/layout/default.php
+msgid "Company name"
+msgstr "اسم الشركة"
+
+#: templates/layout/default.php
+msgid "Role"
+msgstr "الدور الوظيفي"
+
+#: templates/layout/default.php
+msgid "Skills used"
+msgstr "المهارات المستخدمة"
+
+#: templates/layout/default.php
+msgid "Duty"
+msgstr "المهام"
+
+#: templates/layout/default.php
+msgid "Duty / Responsibilities"
+msgstr "المهام / المسؤوليات"
+
+#: templates/layout/default.php
+msgid "Select Type"
+msgstr "اختر النوع"
+
+#: templates/layout/default.php
+msgid "Institution Type"
+msgstr "نوع المؤسسة"
+
+#: templates/layout/default.php
+msgid "Facility Name"
+msgstr "اسم المؤسسة"
+
+#: templates/layout/default.php
+msgid "School / University name"
+msgstr "اسم المدرسة / الجامعة"
+
+#: templates/layout/default.php
+msgid "Major / Specialization"
+msgstr "التخصص"
+
+#: templates/layout/default.php
+msgid "Telecom, IT, CS etc"
+msgstr "اتصالات، تقنية معلومات، علوم حاسوب، إلخ"
+
+#: templates/layout/default.php
+msgid "Certificate Name"
+msgstr "اسم الشهادة"
+
+#: templates/layout/default.php
+msgid "Certificate name"
+msgstr "اسم الشهادة"
+
+#: templates/layout/default.php
+msgid "Field / Majority"
+msgstr "المجال / التخصص"
+
+#: templates/layout/default.php
+msgid "e.g. Cloud Architecture"
+msgstr "مثال: هندسة الحلول السحابية"
+
+#: templates/layout/default.php
+msgid "Certificate URL"
+msgstr "رابط الشهادة"
+
+#: templates/layout/default.php
+msgid "e.g. https://..."
+msgstr "مثال: https://..."
+
+#: templates/layout/default.php
+msgid "Select Level"
+msgstr "اختر المستوى"
+
+#: templates/layout/default.php
+msgid "Language"
+msgstr "اللغة"
+
+#: templates/layout/default.php
+msgid "e.g. Arabic, English"
+msgstr "مثال: العربية، الإنجليزية"
+
+#: templates/layout/default.php
+msgid "Proficiency Level"
+msgstr "مستوى الإجادة"
+
+#: templates/layout/default.php
+msgid "Register Talent Profile & CV"
+msgstr "تسجيل ملف كفاءة وسيرة ذاتية"
+
+#: templates/layout/default.php
+msgid "Edit Talent Profile & CV"
+msgstr "تعديل ملف الكفاءة والسيرة الذاتية"
+
+#: templates/layout/default.php
+msgid "Talent Profile"
+msgstr "ملف الكفاءة"
+
+#: templates/layout/default.php
+msgid "Edit Business Profile"
+msgstr "تعديل ملف النشاط التجاري"
+
+#: templates/layout/default.php
+msgid "View filtered companies"
+msgstr "عرض الشركات حسب التصنيف"
+
+#: templates/layout/default.php
+msgid "Edit Category"
+msgstr "تعديل التصنيف"
+
+#: templates/layout/default.php
+msgid "Are you sure you want to delete this category?"
+msgstr "هل أنت متأكد من حذف هذا التصنيف؟"
+
+#: templates/layout/default.php
+msgid "Are you sure you want to delete this article?"
+msgstr "هل أنت متأكد من حذف هذا المقال؟"
+
+#: templates/layout/default.php
+msgid "Are you sure you want to delete this contact?"
+msgstr "هل أنت متأكد من حذف جهة الاتصال هذه؟"
+
+#------------------------------------------------------------
+# templates/layout/error.php
+#------------------------------------------------------------
+
+#: templates/layout/error.php
+msgid "Back"
+msgstr "رجوع"
+
+#------------------------------------------------------------
+# src/Controller/CategoriesController.php
+#------------------------------------------------------------
+
+#: src/Controller/CategoriesController.php
+msgid "Record added successfully"
+msgstr "تمت إضافة السجل بنجاح"
+
+#============================================================
+# Keys used by templates outside templates/Admin that were
+# missing from this file (added 2026-11-28).
+#============================================================
+
+#------------------------------------------------------------
+# templates/element/admin_footer.php
+#------------------------------------------------------------
+
+#: templates/element/admin_footer.php
+msgid "Copyright"
+msgstr "حقوق النشر"
+
+#: templates/element/admin_footer.php
+#: templates/element/footer copy.php
+msgid "All rights reserved."
+msgstr "جميع الحقوق محفوظة."
+
+#: templates/element/admin_footer.php
+msgid "Powered by"
+msgstr "بدعم من"
+
+#------------------------------------------------------------
+# templates/element/admin_header.php
+#------------------------------------------------------------
+
+#: templates/element/admin_header.php
+msgid "Toggle menu"
+msgstr "إظهار/إخفاء القائمة"
+
+#: templates/element/admin_header.php
+msgid "Admin modules"
+msgstr "أقسام الإدارة"
+
+#: templates/element/admin_header.php
+msgid "Warning"
+msgstr "تحذير"
+
+#: templates/element/admin_header.php
+msgid "You are not activated yet. Check your email."
+msgstr "حسابك غير مفعّل بعد. تحقق من بريدك الإلكتروني."
+
+#: templates/element/admin_header.php
+msgid "Send activation again"
+msgstr "إعادة إرسال رسالة التفعيل"
+
+#: templates/element/admin_header.php
+msgid "My Account"
+msgstr "حسابي"
+
+#: templates/element/admin_header.php
+msgid "Public Site"
+msgstr "الموقع العام"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+#------------------------------------------------------------
+# templates/element/admin_sidebar.php
+#------------------------------------------------------------
+
+#: templates/element/admin_sidebar.php
+msgid "Users"
+msgstr "المستخدمون"
+
+#: templates/element/admin_sidebar.php
+msgid "Workers"
+msgstr "الكفاءات"
+
+#: templates/element/admin_sidebar.php
+#: templates/element/header copy.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Templates"
+msgstr "القوالب"
+
+#: templates/element/admin_sidebar.php
+msgid "Articles"
+msgstr "المقالات"
+
+#: templates/element/admin_sidebar.php
+#: templates/element/Modals/viewUser.php
+msgid "Configs"
+msgstr "الإعدادات"
+
+#: templates/element/admin_sidebar.php
+msgid "Logs"
+msgstr "سجلات النظام"
+
+#: templates/element/admin_sidebar.php
+#: templates/layout/admin.php
+msgid "Close menu"
+msgstr "إغلاق القائمة"
+
+#: templates/element/admin_sidebar.php
+msgid "Admin navigation"
+msgstr "قائمة التنقل في لوحة الإدارة"
+
+#: templates/element/admin_sidebar.php
+msgid "Project Modules"
+msgstr "أقسام المشروع"
+
+#: templates/element/admin_sidebar.php
+msgid "Full Screen"
+msgstr "ملء الشاشة"
+
+#------------------------------------------------------------
+# templates/element/footer copy.php
+#------------------------------------------------------------
+
+#: templates/element/footer copy.php
+msgid "Modern communication solutions for your business. Empowering you with AI and WhatsApp integrations."
+msgstr "حلول تواصل عصرية لأعمالك. نمكّنك بتقنيات الذكاء الاصطناعي وتكاملات واتساب."
+
+#: templates/element/footer copy.php
+msgid "Product"
+msgstr "المنتج"
+
+#: templates/element/footer copy.php
+#: templates/element/header copy.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Features"
+msgstr "المزايا"
+
+#: templates/element/footer copy.php
+#: templates/element/header copy.php
+#: templates/Pages/home_gemini.php
+msgid "Pricing"
+msgstr "الأسعار"
+
+#: templates/element/footer copy.php
+msgid "API"
+msgstr "واجهة API"
+
+#: templates/element/footer copy.php
+msgid "Support"
+msgstr "الدعم"
+
+#: templates/element/footer copy.php
+msgid "Documentation"
+msgstr "التوثيق"
+
+#: templates/element/footer copy.php
+msgid "Guide"
+msgstr "الدليل"
+
+#: templates/element/footer copy.php
+msgid "Legal"
+msgstr "الشؤون القانونية"
+
+#: templates/element/footer copy.php
+#: templates/Pages/home---.php
+msgid "Privacy Policy"
+msgstr "سياسة الخصوصية"
+
+#: templates/element/footer copy.php
+#: templates/Pages/home---.php
+msgid "Terms of Service"
+msgstr "شروط الخدمة"
+
+#: templates/element/footer copy.php
+msgid "Cookie Policy"
+msgstr "سياسة ملفات تعريف الارتباط"
+
+#: templates/element/footer copy.php
+msgid "Made with ❤️ for modern businesses."
+msgstr "صُنع بـ ❤️ للأعمال العصرية."
+
+#------------------------------------------------------------
+# templates/element/header copy.php
+#------------------------------------------------------------
+
+#: templates/element/header copy.php
+#: templates/Pages/home---.php
+#: templates/Pages/home_gemini.php
+msgid "How It Works"
+msgstr "كيف يعمل"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditCategory.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditCategory.php
+msgid "Parent"
+msgstr "التصنيف الأب"
+
+#: templates/element/Modals/addEditCategory.php
+msgid "Priority"
+msgstr "الأولوية"
+
+#: templates/element/Modals/addEditCategory.php
+#: templates/element/Modals/addEditCompany.php
+#: templates/element/Modals/addEditTmplt.php
+#: templates/element/Modals/addEditWorker.php
+#: templates/layout/admin.php
+msgid "Active"
+msgstr "نشط"
+
+#: templates/element/Modals/addEditCategory.php
+#: templates/element/Modals/addEditCompany.php
+#: templates/element/Modals/addEditTmplt.php
+#: templates/element/Modals/addEditWorker.php
+#: templates/layout/admin.php
+msgid "Inactive"
+msgstr "غير نشط"
+
+#: templates/element/Modals/addEditCategory.php
+msgid "Icon"
+msgstr "الأيقونة"
+
+#: templates/element/Modals/addEditCategory.php
+msgid "Icon name (e.g. bi-tag)"
+msgstr "اسم الأيقونة (مثال: bi-tag)"
+
+#: templates/element/Modals/addEditCategory.php
+#: templates/element/Modals/addEditCompany.php
+#: templates/element/Modals/addEditConfig.php
+#: templates/element/Modals/addEditTmplt.php
+#: templates/element/Modals/addEditUser.php
+msgid "Save"
+msgstr "حفظ"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditCompany.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditCompany.php
+msgid "Add Company"
+msgstr "إضافة شركة"
+
+#: templates/element/Modals/addEditCompany.php
+msgid "Edit Company"
+msgstr "تعديل الشركة"
+
+#: templates/element/Modals/addEditCompany.php
+msgid "Select Template"
+msgstr "اختر القالب"
+
+#: templates/element/Modals/addEditCompany.php
+msgid "Short Description"
+msgstr "وصف مختصر"
+
+#: templates/element/Modals/addEditCompany.php
+#: templates/element/Modals/viewCompany.php
+msgid "Description"
+msgstr "الوصف"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditConfig.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditConfig.php
+msgid "Edit config"
+msgstr "تعديل الإعداد"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "Settings Items"
+msgstr "عناصر الإعدادات"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "Name"
+msgstr "الاسم"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "e.g. theme1"
+msgstr "مثال: theme1"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "Preview Image"
+msgstr "صورة المعاينة"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "e.g. img.jpg"
+msgstr "مثال: img.jpg"
+
+#: templates/element/Modals/addEditConfig.php
+msgid "Add New Item"
+msgstr "إضافة عنصر جديد"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditTmplt.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditTmplt.php
+msgid "Add Template"
+msgstr "إضافة قالب"
+
+#: templates/element/Modals/addEditTmplt.php
+msgid "Edit Template"
+msgstr "تعديل القالب"
+
+#: templates/element/Modals/addEditTmplt.php
+msgid "Template Name"
+msgstr "اسم القالب"
+
+#: templates/element/Modals/addEditTmplt.php
+msgid "Template Photo"
+msgstr "صورة القالب"
+
+#: templates/element/Modals/addEditTmplt.php
+msgid "Template Code"
+msgstr "كود القالب"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditUser.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditUser.php
+msgid "Add User"
+msgstr "إضافة مستخدم"
+
+#: templates/element/Modals/addEditUser.php
+msgid "Edit User"
+msgstr "تعديل المستخدم"
+
+#: templates/element/Modals/addEditUser.php
+#: templates/element/Modals/viewUser.php
+msgid "email"
+msgstr "البريد الإلكتروني"
+
+#: templates/element/Modals/addEditUser.php
+msgid "mobile"
+msgstr "الجوال"
+
+#: templates/element/Modals/addEditUser.php
+msgid "address"
+msgstr "العنوان"
+
+#: templates/element/Modals/addEditUser.php
+#: templates/element/Modals/viewUser.php
+msgid "Domains"
+msgstr "النطاقات"
+
+#: templates/element/Modals/addEditUser.php
+msgid "domains_desc"
+msgstr "أضف النطاقات المرتبطة بهذا المستخدم، كل نطاق كوسم مستقل."
+
+#: templates/element/Modals/addEditUser.php
+msgid "select_role"
+msgstr "اختر الدور الوظيفي"
+
+#: templates/element/Modals/addEditUser.php
+msgid "Whatsapp Messages Templates"
+msgstr "قوالب رسائل واتساب"
+
+#: templates/element/Modals/addEditUser.php
+msgid "stat_sents"
+msgstr "الرسائل المرسلة"
+
+#: templates/element/Modals/addEditUser.php
+msgid "tmplt_name"
+msgstr "اسم القالب"
+
+#: templates/element/Modals/addEditUser.php
+msgid "tmplt_message"
+msgstr "نص الرسالة"
+
+#: templates/element/Modals/addEditUser.php
+msgid "message_params_desc"
+msgstr "يمكنك استخدام المتغيرات داخل نص الرسالة ليتم استبدالها بقيمها عند الإرسال."
+
+#: templates/element/Modals/addEditUser.php
+msgid "caption"
+msgstr "التعليق المرفق"
+
+#: templates/element/Modals/addEditUser.php
+msgid "caption_desc"
+msgstr "نص يظهر مرفقًا مع الصورة أو الفيديو أو معاينة الرابط."
+
+#: templates/element/Modals/addEditUser.php
+msgid "message_type"
+msgstr "نوع الرسالة"
+
+#: templates/element/Modals/addEditUser.php
+msgid "message_type_desc"
+msgstr "اختر نوع الرسالة: نص أو صورة أو فيديو أو معاينة رابط."
+
+#: templates/element/Modals/addEditUser.php
+msgid "width"
+msgstr "العرض"
+
+#: templates/element/Modals/addEditUser.php
+msgid "width_desc"
+msgstr "عرض الوسائط بالبكسل."
+
+#: templates/element/Modals/addEditUser.php
+msgid "height"
+msgstr "الارتفاع"
+
+#: templates/element/Modals/addEditUser.php
+msgid "height_desc"
+msgstr "ارتفاع الوسائط بالبكسل."
+
+#: templates/element/Modals/addEditUser.php
+msgid "mime_type"
+msgstr "نوع MIME"
+
+#: templates/element/Modals/addEditUser.php
+msgid "mime_type_desc"
+msgstr "نوع MIME للملف، مثال: image/jpeg أو video/mp4."
+
+#: templates/element/Modals/addEditUser.php
+msgid "Whatsapp Numbers"
+msgstr "أرقام واتساب"
+
+#: templates/element/Modals/addEditUser.php
+msgid "whatsapp_number"
+msgstr "رقم واتساب"
+
+#: templates/element/Modals/addEditUser.php
+msgid "whatsapp_apikey"
+msgstr "مفتاح API لواتساب"
+
+#: templates/element/Modals/addEditUser.php
+msgid "tmplts_ids"
+msgstr "القوالب المرتبطة"
+
+#: templates/element/Modals/addEditUser.php
+msgid "tmplts_ids_desc"
+msgstr "اختر القوالب التي يمكن إرسالها من هذا الرقم."
+
+#: templates/element/Modals/addEditUser.php
+msgid "add"
+msgstr "إضافة"
+
+#------------------------------------------------------------
+# templates/element/Modals/addEditWorker.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Add Worker"
+msgstr "إضافة كفاءة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Edit Worker"
+msgstr "تعديل ملف الكفاءة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Basic Information"
+msgstr "المعلومات الأساسية"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Worker Full Name"
+msgstr "الاسم الكامل لصاحب الملف"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "e.g. John Doe, Senior Engineer"
+msgstr "مثال: أحمد محمد، مهندس أول"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "e.g. United Arab Emirates, Turkey"
+msgstr "مثال: الإمارات العربية المتحدة، تركيا"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "e.g. Dubai, Istanbul"
+msgstr "مثال: دبي، إسطنبول"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Short Headline / Bio"
+msgstr "عنوان مختصر / نبذة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Brief one-liner or role summary (e.g. Senior Full-Stack CakePHP & Vue Architect)"
+msgstr "سطر موجز أو ملخص للدور الوظيفي (مثال: مهندس برمجيات أول متكامل في CakePHP و Vue)"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Office / Residential Address"
+msgstr "عنوان المكتب / السكن"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "The CV is stored as clean JSON sections (Personal Summary, Skills, Work Experience, Education, Certifications, Languages, Projects) for ATS-friendly parsing and modular rendering."
+msgstr "تُحفظ السيرة الذاتية في أقسام JSON منظمة (الملخص الشخصي، المهارات، الخبرة العملية، التعليم، الشهادات، اللغات، المشاريع) لتسهيل قراءتها عبر أنظمة تتبع المتقدمين (ATS) وعرضها بشكل مرن."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Concise professional overview, career highlights, strengths..."
+msgstr "نبذة مهنية موجزة، أبرز المحطات المهنية، نقاط القوة..."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Remove Skill"
+msgstr "إزالة المهارة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "No skills added yet."
+msgstr "لم تُضف أي مهارات بعد."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Remove Experience"
+msgstr "إزالة الخبرة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "No work experience added yet."
+msgstr "لم تُضف أي خبرة عملية بعد."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "School"
+msgstr "مدرسة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Institute"
+msgstr "معهد"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "University"
+msgstr "جامعة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "school / university name"
+msgstr "اسم المدرسة / الجامعة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Remove Education"
+msgstr "إزالة المؤهل التعليمي"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "No education entries added yet."
+msgstr "لم تُضف أي مؤهلات تعليمية بعد."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Remove Certificate"
+msgstr "إزالة الشهادة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "No certifications added yet."
+msgstr "لم تُضف أي شهادات بعد."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Basic"
+msgstr "أساسي"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Good"
+msgstr "جيد"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Professional"
+msgstr "احترافي"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Native"
+msgstr "اللغة الأم"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Remove Language"
+msgstr "إزالة اللغة"
+
+#: templates/element/Modals/addEditWorker.php
+msgid "No languages added yet."
+msgstr "لم تُضف أي لغات بعد."
+
+#: templates/element/Modals/addEditWorker.php
+msgid "Save Worker"
+msgstr "حفظ ملف الكفاءة"
+
+#------------------------------------------------------------
+# templates/element/Modals/viewCompany.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/viewCompany.php
+msgid "View Company"
+msgstr "عرض الشركة"
+
+#: templates/element/Modals/viewCompany.php
+msgid "Updated"
+msgstr "تاريخ التحديث"
+
+#------------------------------------------------------------
+# templates/element/Modals/viewLog.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/viewLog.php
+#: templates/element/Modals/viewUser.php
+msgid "View"
+msgstr "عرض"
+
+#: templates/element/Modals/viewLog.php
+msgid "URL"
+msgstr "الرابط"
+
+#: templates/element/Modals/viewLog.php
+msgid "Section"
+msgstr "القسم"
+
+#: templates/element/Modals/viewLog.php
+msgid "Action"
+msgstr "الإجراء"
+
+#: templates/element/Modals/viewLog.php
+msgid "ID"
+msgstr "المعرّف"
+
+#: templates/element/Modals/viewLog.php
+msgid "Log Changes"
+msgstr "تغييرات السجل"
+
+#: templates/element/Modals/viewLog.php
+msgid "Before"
+msgstr "قبل"
+
+#: templates/element/Modals/viewLog.php
+msgid "After"
+msgstr "بعد"
+
+#------------------------------------------------------------
+# templates/element/Modals/viewTmplt.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/viewTmplt.php
+msgid "View Template"
+msgstr "عرض القالب"
+
+#: templates/element/Modals/viewTmplt.php
+msgid "Code"
+msgstr "الكود"
+
+#------------------------------------------------------------
+# templates/element/Modals/viewUser.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/viewUser.php
+msgid "Token"
+msgstr "رمز الوصول"
+
+#: templates/element/Modals/viewUser.php
+msgid "Remote Token"
+msgstr "رمز الوصول الخارجي"
+
+#: templates/element/Modals/viewUser.php
+msgid "Last Login"
+msgstr "آخر تسجيل دخول"
+
+#: templates/element/Modals/viewUser.php
+msgid "Logins"
+msgstr "عدد مرات الدخول"
+
+#: templates/element/Modals/viewUser.php
+msgid "IP Address"
+msgstr "عنوان IP"
+
+#------------------------------------------------------------
+# templates/element/Modals/viewWorker.php
+#------------------------------------------------------------
+
+#: templates/element/Modals/viewWorker.php
+msgid "No headline provided"
+msgstr "لا يوجد عنوان رئيسي"
+
+#: templates/element/Modals/viewWorker.php
+msgid "Structured Curriculum Vitae (CV)"
+msgstr "السيرة الذاتية المنظمة (CV)"
+
+#: templates/element/Modals/viewWorker.php
+msgid "No CV content currently recorded for this worker."
+msgstr "لا يوجد محتوى سيرة ذاتية مسجل لهذه الكفاءة حاليًا."
+
+#------------------------------------------------------------
+# templates/element/paginator-ng.php
+#------------------------------------------------------------
+
+#: templates/element/paginator-ng.php
+msgid "pagination"
+msgstr "التنقل بين الصفحات"
+
+#------------------------------------------------------------
+# templates/element/tagInput-ng.php
+#------------------------------------------------------------
+
+#: templates/element/tagInput-ng.php
+msgid "Tags"
+msgstr "الوسوم"
+
+#------------------------------------------------------------
+# templates/layout/admin.php
+#------------------------------------------------------------
+
+#: templates/layout/admin.php
+msgid "Admin"
+msgstr "الإدارة"
+
+#: templates/layout/admin.php
+msgid "is-email-msg"
+msgstr "يرجى إدخال بريد إلكتروني صحيح"
+
+#: templates/layout/admin.php
+msgid "is-number-msg"
+msgstr "يرجى إدخال قيمة رقمية صحيحة"
+
+#: templates/layout/admin.php
+msgid "is-integer-msg"
+msgstr "يرجى إدخال عدد صحيح"
+
+#: templates/layout/admin.php
+msgid "is-flaot-msg"
+msgstr "يرجى إدخال رقم عشري صحيح"
+
+#: templates/layout/admin.php
+msgid "is-version-msg"
+msgstr "يرجى إدخال رقم إصدار صحيح (مثال: 1.0.0)"
+
+#: templates/layout/admin.php
+msgid "is-password-msg"
+msgstr "يرجى إدخال كلمة مرور صالحة"
+
+#: templates/layout/admin.php
+msgid "is-paragraph-msg"
+msgstr "يرجى إدخال نص صالح"
+
+#: templates/layout/admin.php
+msgid "is-empty-msg"
+msgstr "هذا الحقل مطلوب"
+
+#: templates/layout/admin.php
+msgid "is-selected-empty-msg"
+msgstr "يرجى تحديد خيار واحد على الأقل"
+
+#: templates/layout/admin.php
+msgid "is-phone-msg"
+msgstr "يرجى إدخال رقم هاتف صحيح"
+
+#: templates/layout/admin.php
+msgid "system_message"
+msgstr "رسالة النظام"
+
+#: templates/layout/admin.php
+msgid "disabled"
+msgstr "معطّل"
+
+#: templates/layout/admin.php
+msgid "enabled"
+msgstr "مفعّل"
+
+#: templates/layout/admin.php
+msgid "note-message"
+msgstr "تنبيه"
+
+#: templates/layout/admin.php
+msgid "sys-msg"
+msgstr "رسالة النظام"
+
+#: templates/layout/admin.php
+msgid "save-success"
+msgstr "تم الحفظ بنجاح"
+
+#: templates/layout/admin.php
+msgid "delete_selected_records"
+msgstr "هل تريد حذف السجلات المحددة؟"
+
+#: templates/layout/admin.php
+msgid "enable_selected_records"
+msgstr "هل تريد تفعيل السجلات المحددة؟"
+
+#: templates/layout/admin.php
+msgid "disable_selected_records"
+msgstr "هل تريد تعطيل السجلات المحددة؟"
+
+#: templates/layout/admin.php
+msgid "multi-handling-success"
+msgstr "تم تنفيذ العملية على السجلات المحددة بنجاح"
+
+#: templates/layout/admin.php
+msgid "multi-handling-fail"
+msgstr "فشل تنفيذ العملية على السجلات المحددة"
+
+#: templates/layout/admin.php
+msgid "delete_confirm"
+msgstr "هل أنت متأكد من الحذف؟"
+
+#: templates/layout/admin.php
+msgid "do_you_want_to_delete_image"
+msgstr "هل تريد حذف هذه الصورة؟"
+
+#: templates/layout/admin.php
+msgid "delete-image-success"
+msgstr "تم حذف الصورة بنجاح"
+
+#: templates/layout/admin.php
+msgid "delete-image-fail"
+msgstr "فشل حذف الصورة"
+
+#: templates/layout/admin.php
+msgid "search-success"
+msgstr "تم البحث بنجاح"
+
+#: templates/layout/admin.php
+msgid "search-fail"
+msgstr "فشل البحث"
+
+#: templates/layout/admin.php
+msgid "link_copied"
+msgstr "تم نسخ الرابط"
+
+#: templates/layout/admin.php
+msgid "red_star_required_fields"
+msgstr "الحقول المميزة بنجمة حمراء مطلوبة"
+
+#: templates/layout/admin.php
+msgid "only_numbers"
+msgstr "أرقام فقط"
+
+#------------------------------------------------------------
+# templates/Pages/home---.php
+#------------------------------------------------------------
+
+#: templates/Pages/home---.php
+msgid "Explore Best Providers In City"
+msgstr "استكشف أفضل مزودي الخدمات في مدينتك"
+
+#: templates/Pages/home---.php
+msgid "Find great places to stay, eat, shop, or visit from local experts."
+msgstr "اعثر على أماكن رائعة للإقامة أو تناول الطعام أو التسوق أو الزيارة بتوصية من خبراء محليين."
+
+#: templates/Pages/home---.php
+msgid "What are you looking for?"
+msgstr "عمَّ تبحث؟"
+
+#: templates/Pages/home---.php
+msgid "CVs"
+msgstr "السير الذاتية"
+
+#: templates/Pages/home---.php
+msgid "Factories"
+msgstr "المصانع"
+
+#: templates/Pages/home---.php
+msgid "Services"
+msgstr "الخدمات"
+
+#: templates/Pages/home---.php
+msgid "Engineers"
+msgstr "المهندسون"
+
+#: templates/Pages/home---.php
+msgid "Doctors"
+msgstr "الأطباء"
+
+#: templates/Pages/home---.php
+msgid "Decoration"
+msgstr "الديكور"
+
+#: templates/Pages/home---.php
+msgid "Furnaiture"
+msgstr "الأثاث"
+
+#: templates/Pages/home---.php
+msgid "Events"
+msgstr "الفعاليات"
+
+#: templates/Pages/home---.php
+msgid "The Latest Listings"
+msgstr "أحدث الإدراجات"
+
+#: templates/Pages/home---.php
+msgid "Discover the most recently added businesses and providers."
+msgstr "اكتشف أحدث الأنشطة التجارية ومزودي الخدمات المضافين."
+
+#: templates/Pages/home---.php
+msgid "Premium Cleaning Services"
+msgstr "خدمات تنظيف متميزة"
+
+#: templates/Pages/home---.php
+msgid "New York, USA"
+msgstr "نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home---.php
+msgid "John Doe"
+msgstr "جون دو"
+
+#: templates/Pages/home---.php
+msgid "City General Hospital"
+msgstr "مستشفى المدينة العام"
+
+#: templates/Pages/home---.php
+msgid "London, UK"
+msgstr "لندن، المملكة المتحدة"
+
+#: templates/Pages/home---.php
+msgid "Dr. Smith"
+msgstr "د. سميث"
+
+#: templates/Pages/home---.php
+msgid "Tech Solutions Inc."
+msgstr "شركة الحلول التقنية"
+
+#: templates/Pages/home---.php
+msgid "San Francisco, CA"
+msgstr "سان فرانسيسكو، كاليفورنيا"
+
+#: templates/Pages/home---.php
+msgid "Tech Admin"
+msgstr "مدير تقني"
+
+#: templates/Pages/home---.php
+msgid "View All Listings"
+msgstr "عرض كل الإدراجات"
+
+#: templates/Pages/home---.php
+msgid "Explore By Cities"
+msgstr "استكشف حسب المدن"
+
+#: templates/Pages/home---.php
+msgid "Find businesses in the most popular destinations."
+msgstr "اعثر على الأنشطة التجارية في أشهر الوجهات."
+
+#: templates/Pages/home---.php
+msgid "New York"
+msgstr "نيويورك"
+
+#: templates/Pages/home---.php
+msgid "Listings"
+msgstr "إدراج"
+
+#: templates/Pages/home---.php
+msgid "London"
+msgstr "لندن"
+
+#: templates/Pages/home---.php
+msgid "Paris"
+msgstr "باريس"
+
+#: templates/Pages/home---.php
+msgid "Active Listings"
+msgstr "إدراجات نشطة"
+
+#: templates/Pages/home---.php
+msgid "Happy Users"
+msgstr "مستخدمون سعداء"
+
+#: templates/Pages/home---.php
+msgid "Cities Covered"
+msgstr "مدن مشمولة"
+
+#: templates/Pages/home---.php
+msgid "5-Star Reviews"
+msgstr "تقييمات 5 نجوم"
+
+#: templates/Pages/home---.php
+msgid "Top Rated Business"
+msgstr "الأنشطة الأعلى تقييمًا"
+
+#: templates/Pages/home---.php
+msgid "Discover the highest rated providers trusted by our community."
+msgstr "اكتشف مزودي الخدمات الأعلى تقييمًا الذين يثق بهم مجتمعنا."
+
+#: templates/Pages/home---.php
+msgid "Modern Home Decor"
+msgstr "ديكور منزلي عصري"
+
+#: templates/Pages/home---.php
+msgid "Paris, France"
+msgstr "باريس، فرنسا"
+
+#: templates/Pages/home---.php
+msgid "BuildRight Civil"
+msgstr "بيلد رايت للهندسة المدنية"
+
+#: templates/Pages/home---.php
+msgid "Dubai, UAE"
+msgstr "دبي، الإمارات"
+
+#: templates/Pages/home---.php
+msgid "Global Manufacturing"
+msgstr "جلوبال للتصنيع"
+
+#: templates/Pages/home---.php
+msgid "Berlin, Germany"
+msgstr "برلين، ألمانيا"
+
+#: templates/Pages/home---.php
+msgid "Star Event Planners"
+msgstr "ستار لتنظيم الفعاليات"
+
+#: templates/Pages/home---.php
+msgid "Rome, Italy"
+msgstr "روما، إيطاليا"
+
+#: templates/Pages/home---.php
+msgid "Promo Video"
+msgstr "الفيديو الترويجي"
+
+#: templates/Pages/home---.php
+msgid "Watch our introduction to see how everything works."
+msgstr "شاهد الفيديو التعريفي لتتعرف على طريقة عمل المنصة."
+
+#: templates/Pages/home---.php
+msgid "Three simple steps to discover amazing businesses."
+msgstr "ثلاث خطوات بسيطة لاكتشاف أنشطة تجارية مميزة."
+
+#: templates/Pages/home---.php
+msgid "1. Find a Business"
+msgstr "1. ابحث عن نشاط تجاري"
+
+#: templates/Pages/home---.php
+msgid "Search through thousands of listings across various categories."
+msgstr "ابحث بين آلاف الإدراجات في مختلف التصنيفات."
+
+#: templates/Pages/home---.php
+msgid "2. Review & Compare"
+msgstr "2. راجع وقارن"
+
+#: templates/Pages/home---.php
+msgid "Check ratings, read reviews, and compare options."
+msgstr "اطّلع على التقييمات واقرأ المراجعات وقارن بين الخيارات."
+
+#: templates/Pages/home---.php
+msgid "3. Connect Instantly"
+msgstr "3. تواصل فورًا"
+
+#: templates/Pages/home---.php
+msgid "Contact the business directly through our platform."
+msgstr "تواصل مع النشاط التجاري مباشرة عبر منصتنا."
+
+#: templates/Pages/home---.php
+msgid "Our App Available Now"
+msgstr "تطبيقنا متاح الآن"
+
+#: templates/Pages/home---.php
+msgid "Get the app to search and discover amazing businesses on the go. Available for iOS and Android devices. Download now and start exploring."
+msgstr "حمّل التطبيق للبحث واكتشاف أنشطة تجارية مميزة أينما كنت. متاح لأجهزة iOS و Android. حمّله الآن وابدأ الاستكشاف."
+
+#: templates/Pages/home---.php
+msgid "Download on the"
+msgstr "حمّله من"
+
+#: templates/Pages/home---.php
+msgid "GET IT ON"
+msgstr "احصل عليه من"
+
+#: templates/Pages/home---.php
+msgid "Testimonials"
+msgstr "آراء العملاء"
+
+#: templates/Pages/home---.php
+msgid "What our users say about their experience."
+msgstr "ماذا يقول مستخدمونا عن تجربتهم."
+
+#: templates/Pages/home---.php
+msgid "This directory helped me find the perfect interior designer for my new home. Highly recommend it to everyone!"
+msgstr "ساعدني هذا الدليل في العثور على مصمم الديكور الداخلي المثالي لمنزلي الجديد. أنصح به الجميع بشدة!"
+
+#: templates/Pages/home---.php
+msgid "Emily Clark"
+msgstr "إميلي كلارك"
+
+#: templates/Pages/home---.php
+msgid "Homeowner"
+msgstr "مالكة منزل"
+
+#: templates/Pages/home---.php
+msgid "A fantastic platform for finding reliable business partners. The interface is smooth and very user-friendly."
+msgstr "منصة رائعة للعثور على شركاء أعمال موثوقين. الواجهة سلسة وسهلة الاستخدام للغاية."
+
+#: templates/Pages/home---.php
+msgid "David Lee"
+msgstr "ديفيد لي"
+
+#: templates/Pages/home---.php
+msgid "Entrepreneur"
+msgstr "رائد أعمال"
+
+#: templates/Pages/home---.php
+msgid "We listed our company here and saw a 30% increase in leads within the first month. Excellent service!"
+msgstr "أدرجنا شركتنا هنا ولاحظنا زيادة بنسبة 30% في العملاء المحتملين خلال الشهر الأول. خدمة ممتازة!"
+
+#: templates/Pages/home---.php
+msgid "Sarah Wilson"
+msgstr "سارة ويلسون"
+
+#: templates/Pages/home---.php
+msgid "Marketing Manager"
+msgstr "مديرة تسويق"
+
+#: templates/Pages/home---.php
+msgid "B2BMates"
+msgstr "B2BMates"
+
+#: templates/Pages/home---.php
+msgid "The ultimate directory platform to discover best providers, companies, and services in your city."
+msgstr "منصة الدليل الأمثل لاكتشاف أفضل مزودي الخدمات والشركات والخدمات في مدينتك."
+
+#: templates/Pages/home---.php
+msgid "Quick Links"
+msgstr "روابط سريعة"
+
+#: templates/Pages/home---.php
+msgid "About Us"
+msgstr "من نحن"
+
+#: templates/Pages/home---.php
+msgid "Pricing Plans"
+msgstr "خطط الأسعار"
+
+#: templates/Pages/home---.php
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+#: templates/Pages/home---.php
+msgid "123 Business Avenue, NY"
+msgstr "123 شارع الأعمال، نيويورك"
+
+#: templates/Pages/home---.php
+msgid "+1 234 567 8900"
+msgstr "+1 234 567 8900"
+
+#: templates/Pages/home---.php
+msgid "support@b2bmates.com"
+msgstr "support@b2bmates.com"
+
+#: templates/Pages/home---.php
+msgid "B2BMates. All Rights Reserved."
+msgstr "B2BMates. جميع الحقوق محفوظة."
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Welcome Back,"
+msgstr "مرحبًا بعودتك،"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Quick access to your platform modules"
+msgstr "وصول سريع إلى أقسام منصتك"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Teach AI"
+msgstr "تدريب الذكاء الاصطناعي"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "AI Rules"
+msgstr "قواعد الذكاء الاصطناعي"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Company Services"
+msgstr "خدمات الشركة"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Company Faqs"
+msgstr "الأسئلة الشائعة للشركة"
+
+#: templates/Pages/home---.php
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Company Conversations"
+msgstr "محادثات الشركة"
+
+#------------------------------------------------------------
+# templates/Pages/home-vcard.php
+#------------------------------------------------------------
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Welcome"
+msgstr "مرحبًا"
+
+#: templates/Pages/home-vcard.php
+msgid "Next-Gen Digital Cards"
+msgstr "بطاقات رقمية من الجيل الجديد"
+
+#: templates/Pages/home-vcard.php
+msgid "Manage & Track Your"
+msgstr "أدِر وتابع"
+
+#: templates/Pages/home-vcard.php
+msgid "Team Members"
+msgstr "أعضاء فريقك"
+
+#: templates/Pages/home-vcard.php
+msgid "Now"
+msgstr "الآن"
+
+#: templates/Pages/home-vcard.php
+msgid "Empower your organization with smart digital identity tools. Create, assign, and monitor business cards for your entire team from one dashboard."
+msgstr "مكّن مؤسستك بأدوات ذكية للهوية الرقمية. أنشئ بطاقات الأعمال وخصصها وتابعها لفريقك بالكامل من لوحة تحكم واحدة."
+
+#: templates/Pages/home-vcard.php
+msgid "Get Started Free"
+msgstr "ابدأ مجانًا"
+
+#: templates/Pages/home-vcard.php
+msgid "See How It Works"
+msgstr "شاهد كيف يعمل"
+
+#: templates/Pages/home-vcard.php
+msgid "Team Management Dashboard"
+msgstr "لوحة تحكم إدارة الفريق"
+
+#: templates/Pages/home-vcard.php
+msgid "Go Paperless"
+msgstr "تخلَّ عن الورق"
+
+#: templates/Pages/home-vcard.php
+msgid "No Printables"
+msgstr "لا مطبوعات"
+
+#: templates/Pages/home-vcard.php
+msgid "Needed Anymore"
+msgstr "بعد اليوم"
+
+#: templates/Pages/home-vcard.php
+msgid "Ditch paper business cards for good. Your digital card is always up-to-date, eco-friendly, and infinitely shareable — zero printing costs, zero waste."
+msgstr "ودّع بطاقات الأعمال الورقية نهائيًا. بطاقتك الرقمية محدّثة دائمًا وصديقة للبيئة وقابلة للمشاركة بلا حدود — بلا تكاليف طباعة وبلا هدر."
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Create Your Card"
+msgstr "أنشئ بطاقتك"
+
+#: templates/Pages/home-vcard.php
+msgid "View Templates"
+msgstr "عرض القوالب"
+
+#: templates/Pages/home-vcard.php
+msgid "NFC Powered"
+msgstr "مدعومة بتقنية NFC"
+
+#: templates/Pages/home-vcard.php
+msgid "Share Your Contacts"
+msgstr "شارك بيانات اتصالك"
+
+#: templates/Pages/home-vcard.php
+msgid "With One Tap"
+msgstr "بلمسة واحدة"
+
+#: templates/Pages/home-vcard.php
+msgid "Tap your phone or card to share — instantly. NFC, QR code, or link. No apps needed on the other end. Networking has never been this effortless."
+msgstr "قرّب هاتفك أو بطاقتك للمشاركة فورًا — عبر NFC أو رمز QR أو رابط. لا يحتاج الطرف الآخر إلى أي تطبيق. لم يكن بناء العلاقات المهنية بهذه السهولة من قبل."
+
+#: templates/Pages/home-vcard.php
+msgid "Try It Now"
+msgstr "جرّبه الآن"
+
+#: templates/Pages/home-vcard.php
+msgid "Learn More"
+msgstr "اعرف المزيد"
+
+#: templates/Pages/home-vcard.php
+msgid "NFC Card Sharing"
+msgstr "مشاركة البطاقة عبر NFC"
+
+#: templates/Pages/home-vcard.php
+msgid "Active Cards"
+msgstr "بطاقات نشطة"
+
+#: templates/Pages/home-vcard.php
+msgid "Uptime"
+msgstr "جاهزية الخدمة"
+
+#: templates/Pages/home-vcard.php
+msgid "Countries"
+msgstr "دولة"
+
+#: templates/Pages/home-vcard.php
+msgid "Design Library"
+msgstr "مكتبة التصاميم"
+
+#: templates/Pages/home-vcard.php
+msgid "Premium"
+msgstr "نخبة"
+
+#: templates/Pages/home-vcard.php
+msgid "Choose from our curated collection of professional digital card templates. Fully customizable to match your brand."
+msgstr "اختر من مجموعتنا المنتقاة من قوالب البطاقات الرقمية الاحترافية. قابلة للتخصيص بالكامل لتناسب علامتك التجارية."
+
+#: templates/Pages/home-vcard.php
+msgid "Dark Executive Template"
+msgstr "قالب تنفيذي داكن"
+
+#: templates/Pages/home-vcard.php
+msgid "Popular"
+msgstr "الأكثر رواجًا"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Dark Executive"
+msgstr "تنفيذي داكن"
+
+#: templates/Pages/home-vcard.php
+msgid "Ocean Breeze Template"
+msgstr "قالب نسيم المحيط"
+
+#: templates/Pages/home-vcard.php
+msgid "New"
+msgstr "جديد"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Ocean Breeze"
+msgstr "نسيم المحيط"
+
+#: templates/Pages/home-vcard.php
+msgid "Light Minimal Template"
+msgstr "قالب بسيط فاتح"
+
+#: templates/Pages/home-vcard.php
+msgid "Clean"
+msgstr "أنيق"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Light Minimal"
+msgstr "بسيط فاتح"
+
+#: templates/Pages/home-vcard.php
+msgid "Vintage Gold Template"
+msgstr "قالب ذهبي كلاسيكي"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Vintage Gold"
+msgstr "ذهبي كلاسيكي"
+
+#: templates/Pages/home-vcard.php
+msgid "Browse All Templates →"
+msgstr "تصفح كل القوالب ←"
+
+#: templates/Pages/home-vcard.php
+msgid "What You Get"
+msgstr "ما الذي تحصل عليه"
+
+#: templates/Pages/home-vcard.php
+msgid "Powerful"
+msgstr "أقوى"
+
+#: templates/Pages/home-vcard.php
+msgid "Everything your team needs to network smarter, faster, and more professionally than ever."
+msgstr "كل ما يحتاجه فريقك لبناء علاقات مهنية بذكاء وسرعة واحترافية أكثر من أي وقت مضى."
+
+#: templates/Pages/home-vcard.php
+msgid "Smart QR & NFC"
+msgstr "رموز QR ذكية وتقنية NFC"
+
+#: templates/Pages/home-vcard.php
+msgid "Generate dynamic QR codes and enable NFC tapping so anyone can receive your contact instantly — no app required."
+msgstr "أنشئ رموز QR ديناميكية وفعّل المشاركة باللمس عبر NFC ليستلم أي شخص بيانات اتصالك فورًا — دون الحاجة إلى تطبيق."
+
+#: templates/Pages/home-vcard.php
+msgid "Team Dashboard"
+msgstr "لوحة تحكم الفريق"
+
+#: templates/Pages/home-vcard.php
+msgid "Create, assign, update, and revoke digital cards for your entire team from one centralized admin panel."
+msgstr "أنشئ البطاقات الرقمية لفريقك بالكامل وخصصها وحدّثها وألغِها من لوحة إدارة مركزية واحدة."
+
+#: templates/Pages/home-vcard.php
+msgid "Analytics & Insights"
+msgstr "التحليلات والرؤى"
+
+#: templates/Pages/home-vcard.php
+msgid "Track views, taps, and link clicks per card. Know exactly who's networking effectively in your team."
+msgstr "تتبّع المشاهدات واللمسات ونقرات الروابط لكل بطاقة. اعرف بدقة من يبني علاقات مهنية بفاعلية في فريقك."
+
+#: templates/Pages/home-vcard.php
+msgid "Full Customization"
+msgstr "تخصيص كامل"
+
+#: templates/Pages/home-vcard.php
+msgid "Colors, fonts, logos, layouts — every element is customizable to ensure your cards are unmistakably on-brand."
+msgstr "الألوان والخطوط والشعارات والتخطيطات — كل عنصر قابل للتخصيص لتعكس بطاقاتك هوية علامتك التجارية بوضوح."
+
+#: templates/Pages/home-vcard.php
+msgid "Instant Sharing"
+msgstr "مشاركة فورية"
+
+#: templates/Pages/home-vcard.php
+msgid "Share via WhatsApp, Email, SMS, or link. Recipients get your full contact card with one tap — no friction."
+msgstr "شارك عبر واتساب أو البريد الإلكتروني أو الرسائل القصيرة أو رابط. يحصل المستلمون على بطاقة اتصالك كاملة بلمسة واحدة — دون أي تعقيد."
+
+#: templates/Pages/home-vcard.php
+msgid "Enterprise Security"
+msgstr "أمان بمستوى المؤسسات"
+
+#: templates/Pages/home-vcard.php
+msgid "SSL-encrypted, GDPR-compliant, and enterprise-ready. Your data and your clients' data are always protected."
+msgstr "تشفير SSL وتوافق مع اللائحة العامة لحماية البيانات (GDPR) وجاهزية للمؤسسات. بياناتك وبيانات عملائك محمية دائمًا."
+
+#: templates/Pages/home-vcard.php
+msgid "Start For Free →"
+msgstr "ابدأ مجانًا ←"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Why Choose Us"
+msgstr "لماذا تختارنا"
+
+#: templates/Pages/home-vcard.php
+msgid "User Rating"
+msgstr "تقييم المستخدمين"
+
+#: templates/Pages/home-vcard.php
+msgid "Why B2BMates"
+msgstr "لماذا B2BMates"
+
+#: templates/Pages/home-vcard.php
+msgid "The"
+msgstr "إنه"
+
+#: templates/Pages/home-vcard.php
+msgid "Smarter Choice"
+msgstr "الخيار الأذكى"
+
+#: templates/Pages/home-vcard.php
+msgid "for Modern Teams"
+msgstr "للفرق العصرية"
+
+#: templates/Pages/home-vcard.php
+msgid "We built B2BMates to solve the real frustrations of managing business identities at scale — no more reprints, outdated info, or lost cards."
+msgstr "أنشأنا B2BMates لحل المشكلات الحقيقية في إدارة الهويات المهنية على نطاق واسع — لا إعادة طباعة ولا بيانات قديمة ولا بطاقات مفقودة بعد اليوم."
+
+#: templates/Pages/home-vcard.php
+msgid "Always up-to-date — edit once, reflects everywhere instantly"
+msgstr "محدّثة دائمًا — عدّل مرة واحدة لينعكس التغيير في كل مكان فورًا"
+
+#: templates/Pages/home-vcard.php
+msgid "Eco-friendly & cost-saving compared to traditional print cards"
+msgstr "صديقة للبيئة وموفّرة للتكاليف مقارنة بالبطاقات المطبوعة التقليدية"
+
+#: templates/Pages/home-vcard.php
+msgid "Works on any device — no app install needed for recipients"
+msgstr "تعمل على أي جهاز — دون حاجة المستلمين إلى تثبيت أي تطبيق"
+
+#: templates/Pages/home-vcard.php
+msgid "Scale effortlessly from 1 to 10,000+ team members"
+msgstr "توسّع بسهولة من عضو واحد إلى أكثر من 10,000 عضو في الفريق"
+
+#: templates/Pages/home-vcard.php
+msgid "Integrates with your CRM, WhatsApp, and marketing tools"
+msgstr "تتكامل مع نظام إدارة علاقات العملاء (CRM) وواتساب وأدواتك التسويقية"
+
+#: templates/Pages/home-vcard.php
+msgid "Join Thousands of Teams →"
+msgstr "انضم إلى آلاف الفرق ←"
+
+#: templates/Pages/home-vcard.php
+msgid "Simple Process"
+msgstr "خطوات بسيطة"
+
+#: templates/Pages/home-vcard.php
+msgid "How It"
+msgstr "كيف"
+
+#: templates/Pages/home-vcard.php
+msgid "Works"
+msgstr "يعمل"
+
+#: templates/Pages/home-vcard.php
+msgid "Get your entire team live with digital cards in under 10 minutes. Seriously."
+msgstr "فعّل البطاقات الرقمية لفريقك بالكامل في أقل من 10 دقائق. فعلًا."
+
+#: templates/Pages/home-vcard.php
+msgid "Create Your Account"
+msgstr "أنشئ حسابك"
+
+#: templates/Pages/home-vcard.php
+msgid "Sign up in seconds. No credit card required for your free trial."
+msgstr "سجّل في ثوانٍ. لا حاجة إلى بطاقة ائتمان لتجربتك المجانية."
+
+#: templates/Pages/home-vcard.php
+msgid "Design Your Cards"
+msgstr "صمّم بطاقاتك"
+
+#: templates/Pages/home-vcard.php
+msgid "Pick a template, add your info and brand colors, and customize to perfection."
+msgstr "اختر قالبًا وأضف بياناتك وألوان علامتك التجارية وخصّصه حتى الكمال."
+
+#: templates/Pages/home-vcard.php
+msgid "Invite Your Team"
+msgstr "ادعُ فريقك"
+
+#: templates/Pages/home-vcard.php
+msgid "Bulk-assign cards to team members in one click. They get their card instantly."
+msgstr "خصّص البطاقات لأعضاء الفريق دفعة واحدة بنقرة واحدة. يحصل كل منهم على بطاقته فورًا."
+
+#: templates/Pages/home-vcard.php
+msgid "Share & Track"
+msgstr "شارك وتابع"
+
+#: templates/Pages/home-vcard.php
+msgid "Share via QR, NFC, or link. Monitor performance from your dashboard."
+msgstr "شارك عبر رمز QR أو NFC أو رابط. وتابع الأداء من لوحة تحكمك."
+
+#: templates/Pages/home-vcard.php
+msgid "Start Your Journey →"
+msgstr "ابدأ رحلتك ←"
+
+#: templates/Pages/home-vcard.php
+msgid "Social Proof"
+msgstr "ثقة عملائنا"
+
+#: templates/Pages/home-vcard.php
+msgid "Loved by"
+msgstr "محبوب لدى"
+
+#: templates/Pages/home-vcard.php
+msgid "Professionals"
+msgstr "المحترفين"
+
+#: templates/Pages/home-vcard.php
+msgid "Thousands of teams worldwide trust B2BMates to represent their brand professionally."
+msgstr "آلاف الفرق حول العالم تثق في B2BMates لتمثيل علاماتها التجارية باحترافية."
+
+#: templates/Pages/home-vcard.php
+msgid "\"This completely changed how our sales team networks. We've seen a 40% increase in follow-up rates since switching to B2BMates. Absolutely phenomenal.\""
+msgstr "«لقد غيّر هذا تمامًا طريقة فريق مبيعاتنا في بناء العلاقات. لاحظنا زيادة بنسبة 40% في معدلات المتابعة منذ انتقالنا إلى B2BMates. مذهل بكل معنى الكلمة.»"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Sarah Jenkins"
+msgstr "سارة جينكينز"
+
+#: templates/Pages/home-vcard.php
+msgid "Sales Director, TechFlow Inc."
+msgstr "مديرة المبيعات، TechFlow Inc."
+
+#: templates/Pages/home-vcard.php
+msgid "\"The NFC feature is a game-changer at conferences. I just tap my phone and the connection is made — people are always impressed. Worth every penny.\""
+msgstr "«ميزة NFC تُحدث فرقًا كبيرًا في المؤتمرات. أقرّب هاتفي فقط فيتم التواصل — ودائمًا ينبهر الناس. تستحق كل قرش.»"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Michael Chen"
+msgstr "مايكل تشن"
+
+#: templates/Pages/home-vcard.php
+msgid "Founder, NovaSpark Labs"
+msgstr "المؤسس، NovaSpark Labs"
+
+#: templates/Pages/home-vcard.php
+msgid "\"Managing 600+ employee cards used to be a quarterly nightmare. Now it takes minutes. The team dashboard alone is worth the subscription 10x over.\""
+msgstr "«كانت إدارة أكثر من 600 بطاقة موظف كابوسًا يتكرر كل ربع سنة. أما الآن فتستغرق دقائق. لوحة تحكم الفريق وحدها تساوي عشرة أضعاف قيمة الاشتراك.»"
+
+#: templates/Pages/home-vcard.php
+#: templates/Pages/home_gemini.php
+msgid "Emma Roberts"
+msgstr "إيما روبرتس"
+
+#: templates/Pages/home-vcard.php
+msgid "HR Director, GlobalEdge Corp."
+msgstr "مديرة الموارد البشرية، GlobalEdge Corp."
+
+#: templates/Pages/home-vcard.php
+msgid "Join Our Community →"
+msgstr "انضم إلى مجتمعنا ←"
+
+#: templates/Pages/home-vcard.php
+msgid "Trusted By"
+msgstr "يثق بنا"
+
+#: templates/Pages/home-vcard.php
+msgid "Our"
+msgstr "تعرّف على"
+
+#: templates/Pages/home-vcard.php
+msgid "Trusted Clients"
+msgstr "عملائنا الموثوقين"
+
+#: templates/Pages/home-vcard.php
+msgid "Backed By"
+msgstr "بدعم من"
+
+#: templates/Pages/home-vcard.php
+msgid "Sponsors"
+msgstr "رعاتنا"
+
+#: templates/Pages/home-vcard.php
+msgid "Become a Partner →"
+msgstr "كن شريكًا ←"
+
+#------------------------------------------------------------
+# templates/Pages/home_gemini.php
+#------------------------------------------------------------
+
+#: templates/Pages/home_gemini.php
+msgid "You can manage and track your team members now"
+msgstr "يمكنك الآن إدارة أعضاء فريقك ومتابعتهم"
+
+#: templates/Pages/home_gemini.php
+msgid "Empower your business with smart digital tools designed for seamless team collaboration."
+msgstr "مكّن أعمالك بأدوات رقمية ذكية مصممة لتعاون سلس بين أعضاء الفريق."
+
+#: templates/Pages/home_gemini.php
+msgid "Get Started"
+msgstr "ابدأ الآن"
+
+#: templates/Pages/home_gemini.php
+msgid "Team Management"
+msgstr "إدارة الفريق"
+
+#: templates/Pages/home_gemini.php
+msgid "No printables needed anymore"
+msgstr "لا حاجة إلى المطبوعات بعد اليوم"
+
+#: templates/Pages/home_gemini.php
+msgid "Go green and digital. Share your professional identity without wasting paper."
+msgstr "كن صديقًا للبيئة وتحوّل إلى الرقمية. شارك هويتك المهنية دون هدر الورق."
+
+#: templates/Pages/home_gemini.php
+msgid "Digital Card"
+msgstr "بطاقة رقمية"
+
+#: templates/Pages/home_gemini.php
+msgid "Share your contacts with one tap"
+msgstr "شارك بيانات اتصالك بلمسة واحدة"
+
+#: templates/Pages/home_gemini.php
+msgid "Use NFC technology to effortlessly network and connect with clients instantly."
+msgstr "استخدم تقنية NFC لبناء علاقاتك المهنية بسهولة والتواصل مع العملاء فورًا."
+
+#: templates/Pages/home_gemini.php
+msgid "Try it Now"
+msgstr "جرّبه الآن"
+
+#: templates/Pages/home_gemini.php
+msgid "NFC Sharing"
+msgstr "المشاركة عبر NFC"
+
+#: templates/Pages/home_gemini.php
+msgid "Premium Templates"
+msgstr "قوالب مميزة"
+
+#: templates/Pages/home_gemini.php
+msgid "Template 1"
+msgstr "القالب 1"
+
+#: templates/Pages/home_gemini.php
+msgid "Template 2"
+msgstr "القالب 2"
+
+#: templates/Pages/home_gemini.php
+msgid "Template 3"
+msgstr "القالب 3"
+
+#: templates/Pages/home_gemini.php
+msgid "Template 4"
+msgstr "القالب 4"
+
+#: templates/Pages/home_gemini.php
+msgid "View All Templates"
+msgstr "عرض كل القوالب"
+
+#: templates/Pages/home_gemini.php
+msgid "The Features"
+msgstr "المزايا"
+
+#: templates/Pages/home_gemini.php
+msgid "Smart QR Codes"
+msgstr "رموز QR ذكية"
+
+#: templates/Pages/home_gemini.php
+msgid "Generate custom QR codes that perfectly match your brand identity and link directly to your vCard."
+msgstr "أنشئ رموز QR مخصصة تتوافق تمامًا مع هوية علامتك التجارية وترتبط مباشرة ببطاقة vCard الخاصة بك."
+
+#: templates/Pages/home_gemini.php
+msgid "Easy Sharing"
+msgstr "مشاركة سهلة"
+
+#: templates/Pages/home_gemini.php
+msgid "Share your contact details via WhatsApp, Email, or SMS with a single tap. No app required."
+msgstr "شارك بيانات اتصالك عبر واتساب أو البريد الإلكتروني أو الرسائل القصيرة بلمسة واحدة. دون الحاجة إلى تطبيق."
+
+#: templates/Pages/home_gemini.php
+msgid "Analytics & Tracking"
+msgstr "التحليلات والتتبع"
+
+#: templates/Pages/home_gemini.php
+msgid "Monitor how many times your card has been viewed and track your team's networking performance."
+msgstr "راقب عدد مرات مشاهدة بطاقتك وتتبّع أداء فريقك في بناء العلاقات المهنية."
+
+#: templates/Pages/home_gemini.php
+msgid "Custom Design"
+msgstr "تصميم مخصص"
+
+#: templates/Pages/home_gemini.php
+msgid "Fully customize colors, fonts, and layouts to ensure your digital card reflects your unique brand."
+msgstr "خصّص الألوان والخطوط والتخطيطات بالكامل لتعكس بطاقتك الرقمية علامتك التجارية الفريدة."
+
+#: templates/Pages/home_gemini.php
+msgid "Centralized dashboard to manage, update, and distribute digital cards for your entire organization."
+msgstr "لوحة تحكم مركزية لإدارة البطاقات الرقمية وتحديثها وتوزيعها على مؤسستك بالكامل."
+
+#: templates/Pages/home_gemini.php
+msgid "Secure & Private"
+msgstr "آمن وخاص"
+
+#: templates/Pages/home_gemini.php
+msgid "Enterprise-grade security ensures your contact data and organizational information remain safe."
+msgstr "أمان بمستوى المؤسسات يضمن بقاء بيانات اتصالك ومعلومات مؤسستك في أمان."
+
+#: templates/Pages/home_gemini.php
+msgid "Explore Features"
+msgstr "استكشف المزايا"
+
+#: templates/Pages/home_gemini.php
+msgid "We provide the most robust and elegant digital business card platform on the market, built for modern professionals and enterprises."
+msgstr "نقدّم أقوى وأرقى منصة لبطاقات الأعمال الرقمية في السوق، مصممة للمحترفين والمؤسسات العصرية."
+
+#: templates/Pages/home_gemini.php
+msgid "Eco-friendly alternative to paper cards"
+msgstr "بديل صديق للبيئة للبطاقات الورقية"
+
+#: templates/Pages/home_gemini.php
+msgid "Update information in real-time"
+msgstr "تحديث المعلومات في الوقت الفعلي"
+
+#: templates/Pages/home_gemini.php
+msgid "Cost-effective for large teams"
+msgstr "اقتصادية للفرق الكبيرة"
+
+#: templates/Pages/home_gemini.php
+msgid "Seamless CRM integrations"
+msgstr "تكاملات سلسة مع أنظمة CRM"
+
+#: templates/Pages/home_gemini.php
+msgid "Join Us Today"
+msgstr "انضم إلينا اليوم"
+
+#: templates/Pages/home_gemini.php
+msgid "Why Us"
+msgstr "لماذا نحن"
+
+#: templates/Pages/home_gemini.php
+msgid "Start Your Journey"
+msgstr "ابدأ رحلتك"
+
+#: templates/Pages/home_gemini.php
+msgid "What Our Users Say"
+msgstr "ماذا يقول مستخدمونا"
+
+#: templates/Pages/home_gemini.php
+msgid "\"This platform revolutionized how our sales team networks. We can track connections and update details instantly without reprinting anything.\""
+msgstr "«أحدثت هذه المنصة ثورة في طريقة فريق مبيعاتنا في بناء العلاقات. أصبح بإمكاننا تتبّع جهات الاتصال وتحديث البيانات فورًا دون إعادة طباعة أي شيء.»"
+
+#: templates/Pages/home_gemini.php
+msgid "Sales Director"
+msgstr "مديرة المبيعات"
+
+#: templates/Pages/home_gemini.php
+msgid "\"The templates are gorgeous and the NFC feature works flawlessly. I get compliments on my digital card every time I share it.\""
+msgstr "«القوالب رائعة وميزة NFC تعمل بلا أي خلل. أتلقى الإطراء على بطاقتي الرقمية في كل مرة أشاركها.»"
+
+#: templates/Pages/home_gemini.php
+msgid "Tech Entrepreneur"
+msgstr "رائد أعمال تقني"
+
+#: templates/Pages/home_gemini.php
+msgid "\"Managing 500+ employees' business cards used to be a nightmare. Now it's a centralized breeze. Highly recommended!\""
+msgstr "«كانت إدارة بطاقات أعمال أكثر من 500 موظف كابوسًا. أما الآن فهي مركزية وفي غاية السهولة. أنصح بها بشدة!»"
+
+#: templates/Pages/home_gemini.php
+msgid "HR Manager"
+msgstr "مديرة الموارد البشرية"
+
+#: templates/Pages/home_gemini.php
+msgid "Read More Stories"
+msgstr "اقرأ المزيد من القصص"
+
+#: templates/Pages/home_gemini.php
+msgid "Our Trusted Clients"
+msgstr "عملاؤنا الموثوقون"
+
+#: templates/Pages/home_gemini.php
+msgid "Our Sponsors"
+msgstr "رعاتنا"
+
+#: templates/Pages/home_gemini.php
+msgid "Become a Partner"
+msgstr "كن شريكًا"
+
+#: templates/Pages/home_gemini.php
+msgid "DevZonia AI"
+msgstr "DevZonia AI"
+
+#: templates/Pages/home_gemini.php
+msgid "Modern communication solutions for your business. Manage your AI agents, WhatsApp integrations, and more in one place."
+msgstr "حلول تواصل عصرية لأعمالك. أدِر وكلاء الذكاء الاصطناعي وتكاملات واتساب وغيرها في مكان واحد."
+
+#: templates/Pages/home_gemini.php
+msgid "Links"
+msgstr "روابط"
+
+#: templates/Pages/home_gemini.php
+msgid "support@devzonia.com"
+msgstr "support@devzonia.com"
+
+#: templates/Pages/home_gemini.php
+msgid "+90 555 010 4072"
+msgstr "+90 555 010 4072"
+
+#: templates/Pages/home_gemini.php
+msgid "Login to Dashboard"
+msgstr "الدخول إلى لوحة التحكم"
+
+#: templates/Pages/home_gemini.php
+msgid "DevZonia. All rights reserved."
+msgstr "DevZonia. جميع الحقوق محفوظة."
+
+#------------------------------------------------------------
+# Keys passed to __() as variables (controller name, action, user role)
+#------------------------------------------------------------
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "Tmplts"
+msgstr "القوالب"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "Index"
+msgstr "القائمة"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "admin.root"
+msgstr "مدير عام"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "admin.admin"
+msgstr "مدير"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "admin.editor"
+msgstr "محرر"
+
+#: templates/element/admin_header.php
+#: templates/element/admin_sidebar.php
+msgid "user.admin"
+msgstr "مدير حساب"
+
+#============================================================
+# Hard-coded template text that was wrapped in __() (added 2026-11-28).
+#============================================================
+
+#------------------------------------------------------------
+# templates/element/footer.php
+#------------------------------------------------------------
+
+#: templates/element/footer.php
+msgid "Subscribe For a Newsletter"
+msgstr "اشترك في نشرتنا البريدية"
+
+#: templates/element/footer.php
+msgid "Want to be notified about elite new providers? Just sign up."
+msgstr "هل تريد أن تصلك إشعارات بأحدث مزودي الخدمات المميزين؟ فقط سجّل الآن."
+
+#: templates/element/footer.php
+msgid "Your email address"
+msgstr "بريدك الإلكتروني"
+
+#: templates/element/footer.php
+msgid "Sophisticated business directory providing direct pathways to premium international providers, services, and industrial entities."
+msgstr "دليل أعمال متطور يوفّر لك وصولًا مباشرًا إلى نخبة مزودي الخدمات والخدمات والكيانات الصناعية حول العالم."
+
+#: templates/element/footer.php
+msgid "USA 27TH Brooklyn NY"
+msgstr "27 بروكلين، نيويورك، الولايات المتحدة"
+
+#: templates/element/footer.php
+msgid "Helpful Links"
+msgstr "روابط مفيدة"
+
+#: templates/element/footer.php
+msgid "About Our Company"
+msgstr "عن شركتنا"
+
+#: templates/element/footer.php
+msgid "Our Last News"
+msgstr "آخر أخبارنا"
+
+#: templates/element/footer.php
+msgid "Help Center"
+msgstr "مركز المساعدة"
+
+#: templates/element/footer.php
+msgid "Read all"
+msgstr "قراءة الكل"
+
+#: templates/element/footer.php
+msgid "Get Our App"
+msgstr "حمّل تطبيقنا"
+
+#: templates/element/footer.php
+msgid "Download the application for streamlined booking and exclusive offers."
+msgstr "حمّل التطبيق لحجز أسهل وعروض حصرية."
+
+#: templates/element/footer.php
+msgid "Get it on"
+msgstr "احصل عليه من"
+
+#: templates/element/footer.php
+msgid "Terms of use"
+msgstr "شروط الاستخدام"
+
+#: templates/element/footer.php
+msgid "Blog"
+msgstr "المدونة"
+
+#------------------------------------------------------------
+# templates/layout/default.php
+#------------------------------------------------------------
+
+#: templates/layout/default.php
+msgid "DevZonia Dashboard"
+msgstr "لوحة تحكم DevZonia"
+
+#: templates/layout/default.php
+msgid "Employees"
+msgstr "الموظفين"
+
+#------------------------------------------------------------
+# templates/Pages/home.php
+#------------------------------------------------------------
+
+#: templates/Pages/home.php
+msgid "Your Exclusive Directory"
+msgstr "دليلك الحصري"
+
+#: templates/Pages/home.php
+msgid "Explore Best {0} In City"
+msgstr "استكشف أفضل {0} في مدينتك"
+
+#: templates/Pages/home.php
+msgid "Providers"
+msgstr "مزودي الخدمات"
+
+#: templates/Pages/home.php
+msgid "Discover sophisticated service providers, elite companies, and high-end destinations curated for you."
+msgstr "اكتشف مزودي خدمات متميزين وشركات نخبة ووجهات راقية اخترناها لك."
+
+#: templates/Pages/home.php
+msgid "Company name, keyword..."
+msgstr "اسم الشركة، كلمة مفتاحية..."
+
+#: templates/Pages/home.php
+msgid "Job title, skill, name..."
+msgstr "المسمى الوظيفي، المهارة، الاسم..."
+
+#: templates/Pages/home.php
+msgid "Factory name, product..."
+msgstr "اسم المصنع، المنتج..."
+
+#: templates/Pages/home.php
+msgid "Service name, keyword..."
+msgstr "اسم الخدمة، كلمة مفتاحية..."
+
+#: templates/Pages/home.php
+msgid "Furniture"
+msgstr "الأثاث"
+
+#: templates/Pages/home.php
+msgid "All Cities"
+msgstr "كل المدن"
+
+#: templates/Pages/home.php
+msgid "Kiev"
+msgstr "كييف"
+
+#: templates/Pages/home.php
+msgid "Moscow"
+msgstr "موسكو"
+
+#: templates/Pages/home.php
+msgid "Dubai"
+msgstr "دبي"
+
+#: templates/Pages/home.php
+msgid "Rome"
+msgstr "روما"
+
+#: templates/Pages/home.php
+msgid "Beijing"
+msgstr "بكين"
+
+#: templates/Pages/home.php
+msgid "Global Locations"
+msgstr "مواقع عالمية"
+
+#: templates/Pages/home.php
+msgid "Immerse yourself in premier commercial hubs and discover leading businesses worldwide."
+msgstr "تعرّف على أبرز المراكز التجارية واكتشف الشركات الرائدة حول العالم."
+
+#: templates/Pages/home.php
+msgid "{0} Location"
+msgid_plural "{0} Locations"
+msgstr[0] "لا توجد مواقع"
+msgstr[1] "موقع واحد"
+msgstr[2] "موقعان"
+msgstr[3] "{0} مواقع"
+msgstr[4] "{0} موقعًا"
+msgstr[5] "{0} موقع"
+
+#: templates/Pages/home.php
+msgid "View All Cities"
+msgstr "عرض كل المدن"
+
+#: templates/Pages/home.php
+msgid "New Visitors Every Week"
+msgstr "زائر جديد كل أسبوع"
+
+#: templates/Pages/home.php
+msgid "Happy Customers Every Year"
+msgstr "عميل سعيد كل عام"
+
+#: templates/Pages/home.php
+msgid "Won Amazing Awards"
+msgstr "جائزة مميزة حصدناها"
+
+#: templates/Pages/home.php
+msgid "New Listing Every Week"
+msgstr "إدراج جديد كل أسبوع"
+
+#: templates/Pages/home.php
+msgid "Excellence Awarded"
+msgstr "تميّز يستحق التقدير"
+
+#: templates/Pages/home.php
+msgid "Handpicked businesses consistently delivering distinguished quality and unmatched customer satisfaction."
+msgstr "أنشطة تجارية مختارة بعناية تقدّم دائمًا جودة متميزة ورضا عملاء لا يُضاهى."
+
+#: templates/Pages/home.php
+msgid "Alisa Noory"
+msgstr "أليسا نوري"
+
+#: templates/Pages/home.php
+msgid "Open Now"
+msgstr "مفتوح الآن"
+
+#: templates/Pages/home.php
+msgid "Skyline Structural Engineers"
+msgstr "سكاي لاين للهندسة الإنشائية"
+
+#: templates/Pages/home.php
+msgid "27th Brooklyn New York, USA"
+msgstr "27 بروكلين، نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Pricey"
+msgstr "مرتفع السعر"
+
+#: templates/Pages/home.php
+msgid "Mark Rose"
+msgstr "مارك روز"
+
+#: templates/Pages/home.php
+msgid "27 may 2026"
+msgstr "27 مايو 2026"
+
+#: templates/Pages/home.php
+msgid "Downtown Job Fair Event"
+msgstr "معرض التوظيف في وسط المدينة"
+
+#: templates/Pages/home.php
+msgid "75 Prince St, NY, USA"
+msgstr "75 شارع برنس، نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Ultra High"
+msgstr "مرتفع جدًا"
+
+#: templates/Pages/home.php
+msgid "Lisa Smith"
+msgstr "ليزا سميث"
+
+#: templates/Pages/home.php
+msgid "Close Now"
+msgstr "مغلق الآن"
+
+#: templates/Pages/home.php
+msgid "CarePlus Medical Center"
+msgstr "مركز كير بلس الطبي"
+
+#: templates/Pages/home.php
+msgid "W 85th St, New York, USA"
+msgstr "الشارع 85 غرب، نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Moderate"
+msgstr "متوسط"
+
+#: templates/Pages/home.php
+msgid "Kliff Antony"
+msgstr "كليف أنتوني"
+
+#: templates/Pages/home.php
+msgid "Modernline Furniture Factory"
+msgstr "مصنع مودرن لاين للأثاث"
+
+#: templates/Pages/home.php
+msgid "70 Bright St New York, USA"
+msgstr "70 شارع برايت، نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Nasty Wood"
+msgstr "ناستي وود"
+
+#: templates/Pages/home.php
+msgid "Elegant Home Decoration"
+msgstr "ديكور منزلي أنيق"
+
+#: templates/Pages/home.php
+msgid "34-42 Montgomery St, NY, USA"
+msgstr "34-42 شارع مونتغمري، نيويورك، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Metro Engineering Consultants"
+msgstr "مترو للاستشارات الهندسية"
+
+#: templates/Pages/home.php
+msgid "40 Journal Square Plaza, NJ, USA"
+msgstr "40 جورنال سكوير بلازا، نيوجيرسي، الولايات المتحدة"
+
+#: templates/Pages/home.php
+msgid "Added By {0}"
+msgstr "أضافه {0}"
+
+#: templates/Pages/home.php
+msgid "Check Out All Listings"
+msgstr "تصفح كل الإدراجات"
+
+#: templates/Pages/home.php
+msgid "Corporate Overview"
+msgstr "نبذة عن الشركة"
+
+#: templates/Pages/home.php
+msgid "Get ready to start your exciting journey. Our agency will lead you through the professional digital world."
+msgstr "استعد لبدء رحلتك المشوّقة. فريقنا سيرافقك في عالم الأعمال الرقمي الاحترافي."
+
+#: templates/Pages/home.php
+msgid "Simple Workflow"
+msgstr "آلية عمل بسيطة"
+
+#: templates/Pages/home.php
+msgid "How it works"
+msgstr "كيف يعمل"
+
+#: templates/Pages/home.php
+msgid "A seamless path designed to connect you with premier professionals effortlessly."
+msgstr "مسار سلس صُمم ليصلك بنخبة المحترفين بكل سهولة."
+
+#: templates/Pages/home.php
+msgid "Find Interesting Provider"
+msgstr "اعثر على مزود الخدمة المناسب"
+
+#: templates/Pages/home.php
+msgid "Browse through curated lists of verified companies, specialists, and luxury venues in your area."
+msgstr "تصفح قوائم مختارة من الشركات الموثّقة والمتخصصين والوجهات الراقية في منطقتك."
+
+#: templates/Pages/home.php
+msgid "Contact a Few Owners"
+msgstr "تواصل مع عدد من أصحاب الأعمال"
+
+#: templates/Pages/home.php
+msgid "Reach out directly to corporate directors or professional managers to discuss your specific requirements."
+msgstr "تواصل مباشرة مع مديري الشركات أو المديرين المحترفين لمناقشة متطلباتك الخاصة."
+
+#: templates/Pages/home.php
+msgid "Client Feedback"
+msgstr "تجارب عملائنا"
+
+#: templates/Pages/home.php
+msgid "Hear what industry leaders and establishment owners have to say about our platform."
+msgstr "استمع إلى ما يقوله رواد القطاع وأصحاب المنشآت عن منصتنا."
+
+#: templates/Pages/home.php
+msgid "Andy Dimasky"
+msgstr "آندي ديماسكي"
+
+#: templates/Pages/home.php
+msgid "Engineering Firm Owner"
+msgstr "مالك شركة هندسية"
+
+#: templates/Pages/home.php
+msgid "Via Facebook"
+msgstr "عبر فيسبوك"
+
+#: templates/Pages/home.php
+msgid "Frank Dellov"
+msgstr "فرانك ديلوف"
+
+#: templates/Pages/home.php
+msgid "Clinic Owner"
+msgstr "مالك عيادة"
+
+#: templates/Pages/home.php
+msgid "Via Twitter"
+msgstr "عبر تويتر"
+
+#: templates/Pages/home.php
+msgid "Centa Simpson"
+msgstr "سينتا سيمبسون"
+
+#: templates/Pages/home.php
+msgid "Factory Owner"
+msgstr "مالك مصنع"
+
+#: templates/Pages/home.php
+msgid "Linda Svensky"
+msgstr "ليندا سفينسكي"
+
+#: templates/Pages/home.php
+msgid "Decoration Studio Owner"
+msgstr "مالكة استوديو ديكور"
+
+#: templates/Pages/home.php
+msgid "Via Instagram"
+msgstr "عبر إنستغرام"
+
+#------------------------------------------------------------
+# Offers & Demands (user dashboard tabs + admin modules)
+#------------------------------------------------------------
+
+msgid "My Offers"
+msgstr "عروضي"
+
+msgid "My Demands"
+msgstr "طلباتي"
+
+msgid "Offers"
+msgstr "العروض"
+
+msgid "Demands"
+msgstr "الطلبات"
+
+msgid "Offer"
+msgstr "العرض"
+
+msgid "Demand"
+msgstr "الطلب"
+
+msgid "Products and services your company provides"
+msgstr "المنتجات والخدمات التي تقدمها شركتك"
+
+msgid "Products and services your company is looking for"
+msgstr "المنتجات والخدمات التي تبحث عنها شركتك"
+
+msgid "Add Offer"
+msgstr "إضافة عرض"
+
+msgid "Edit Offer"
+msgstr "تعديل العرض"
+
+msgid "View Offer"
+msgstr "عرض التفاصيل"
+
+msgid "Add Demand"
+msgstr "إضافة طلب"
+
+msgid "Edit Demand"
+msgstr "تعديل الطلب"
+
+msgid "View Demand"
+msgstr "تفاصيل الطلب"
+
+msgid "Offers List"
+msgstr "قائمة العروض"
+
+msgid "Demands List"
+msgstr "قائمة الطلبات"
+
+msgid "Search offers..."
+msgstr "ابحث في العروض..."
+
+msgid "Search demands..."
+msgstr "ابحث في الطلبات..."
+
+msgid "No offers yet"
+msgstr "لا توجد عروض بعد"
+
+msgid "No demands yet"
+msgstr "لا توجد طلبات بعد"
+
+msgid "Tell other businesses what you sell or provide."
+msgstr "أخبر الشركات الأخرى بما تبيعه أو تقدمه."
+
+msgid "Tell other businesses what you need, and let them come to you."
+msgstr "أخبر الشركات الأخرى بما تحتاجه ودعها تتواصل معك."
+
+msgid "Add your company profile first"
+msgstr "أضف ملف شركتك أولاً"
+
+msgid "Offers and demands are published under your company, so we need its details before you can add one."
+msgstr "تُنشر العروض والطلبات باسم شركتك، لذا نحتاج إلى بياناتها قبل أن تضيف أي عرض أو طلب."
+
+msgid "Complete company profile"
+msgstr "أكمل ملف الشركة"
+
+msgid "Loading"
+msgstr "جارٍ التحميل"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Currency"
+msgstr "العملة"
+
+msgid "Paused"
+msgstr "متوقف"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Publish"
+msgstr "نشر"
+
+msgid "Owner"
+msgstr "المالك"
+
+msgid "Select Owner"
+msgstr "اختر المالك"
+
+msgid "Only users with a company profile are listed. The record is saved under their company."
+msgstr "تظهر هنا الحسابات التي لديها ملف شركة فقط، ويُحفظ السجل باسم شركتها."
+
+msgid "A short, clear headline"
+msgstr "عنوان قصير وواضح"
+
+msgid "Leave empty for no price"
+msgstr "اتركه فارغاً إن لم يكن هناك سعر"
+
+msgid "Details, quantities, delivery, conditions..."
+msgstr "التفاصيل، الكميات، التسليم، الشروط..."
+
+msgid "Photos"
+msgstr "الصور"
+
+msgid "Add photo"
+msgstr "إضافة صورة"
+
+msgid "Upload Photos"
+msgstr "رفع الصور"
+
+msgid "Up to {0} photos: PNG, JPG or WebP, 3 MB each."
+msgstr "حتى {0} صور: PNG أو JPG أو WebP بحجم 3 ميغابايت لكل صورة."
+
+msgid "Video link"
+msgstr "رابط الفيديو"
+
+msgid "Specifications"
+msgstr "المواصفات"
+
+msgid "Add specification"
+msgstr "إضافة مواصفة"
+
+msgid "Feature"
+msgstr "الميزة"
+
+msgid "Add feature"
+msgstr "إضافة ميزة"
+
+msgid "Delete the offer \"{0}\"? Its photos are deleted too."
+msgstr "هل تريد حذف العرض \"{0}\"؟ ستُحذف صوره أيضاً."
+
+msgid "Delete the demand \"{0}\"? Its photos are deleted too."
+msgstr "هل تريد حذف الطلب \"{0}\"؟ ستُحذف صوره أيضاً."
+
+msgid "Photos must be PNG, JPG or WebP images of up to 3 MB each"
+msgstr "يجب أن تكون الصور بصيغة PNG أو JPG أو WebP وبحجم لا يتجاوز 3 ميغابايت لكل صورة"
+
+msgid "You can add up to {0} photos"
+msgstr "يمكنك إضافة {0} صور كحد أقصى"
+
+msgid "Record not found"
+msgstr "السجل غير موجود"
+
+msgid "Please complete your company profile first"
+msgstr "يرجى إكمال ملف شركتك أولاً"
+
+msgid "Please choose the owner"
+msgstr "يرجى اختيار المالك"
+
+msgid "This user has no company profile yet"
+msgstr "هذا المستخدم ليس لديه ملف شركة بعد"
+
+msgid "Please enter a title"
+msgstr "يرجى إدخال العنوان"
+
+msgid "Please enter a valid video link (https://...)"
+msgstr "يرجى إدخال رابط فيديو صحيح (https://...)"
+
+msgid "Please enter a valid price"
+msgstr "يرجى إدخال سعر صحيح"
+
+msgid "Please check the form and try again"
+msgstr "يرجى مراجعة البيانات والمحاولة مرة أخرى"
+
+msgid "Could not save the photos, please try again"
+msgstr "تعذر حفظ الصور، يرجى المحاولة مرة أخرى"
+
+msgid "Could not save, please try again"
+msgstr "تعذر الحفظ، يرجى المحاولة مرة أخرى"
+
+msgid "Saved successfully"
+msgstr "تم الحفظ بنجاح"
+
+msgid "Paused: hidden until you publish it again"
+msgstr "تم الإيقاف: سيبقى مخفياً حتى تنشره من جديد"
+
+msgid "Deleted successfully"
+msgstr "تم الحذف بنجاح"
